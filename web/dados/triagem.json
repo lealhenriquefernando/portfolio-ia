@@ -1,0 +1,1354 @@
+{
+ "linhas": [
+  {
+   "pedido_id": "P001",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Produção",
+   "texto": "Mudar a unidade do relatório de refugo de peças para quilos.",
+   "previsto": "Ajuste",
+   "confianca": 0.615
+  },
+  {
+   "pedido_id": "P002",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Produção",
+   "texto": "Quero uma visão nova com a eficiência de cada turno.",
+   "previsto": "Painel novo",
+   "confianca": 0.675
+  },
+  {
+   "pedido_id": "P003",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Financeiro",
+   "texto": "Precisamos de um painel novo para acompanhar o fluxo de caixa por semana, com saldo previsto e realizado.",
+   "previsto": "Painel novo",
+   "confianca": 0.712
+  },
+  {
+   "pedido_id": "P004",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Logística",
+   "texto": "As entregas de ontem sumiram do painel.",
+   "previsto": "Incidente",
+   "confianca": 0.777
+  },
+  {
+   "pedido_id": "P005",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Produção",
+   "texto": "Os números da linha 4 não batem com a contagem da fábrica.",
+   "previsto": "Ajuste",
+   "confianca": 0.238
+  },
+  {
+   "pedido_id": "P006",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Vendas",
+   "texto": "Trocar o gráfico de pizza por barras na página de vendas por canal.",
+   "previsto": "Ajuste",
+   "confianca": 0.509
+  },
+  {
+   "pedido_id": "P007",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Financeiro",
+   "texto": "Desenvolver dashboard de despesas por centro de custo para a reunião de diretoria.",
+   "previsto": "Painel novo",
+   "confianca": 0.622
+  },
+  {
+   "pedido_id": "P008",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Financeiro",
+   "texto": "Acrescentar o ano anterior no gráfico de despesas.",
+   "previsto": "Ajuste",
+   "confianca": 0.786
+  },
+  {
+   "pedido_id": "P009",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Logística",
+   "texto": "Receber o status de entrega das transportadoras por API e gravar na base de pedidos.",
+   "previsto": "Incidente",
+   "confianca": 0.47
+  },
+  {
+   "pedido_id": "P010",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Vendas",
+   "texto": "Enviar a lista de clientes do ERP para a ferramenta de e-mail marketing.",
+   "previsto": "Integração",
+   "confianca": 0.687
+  },
+  {
+   "pedido_id": "P011",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Produção",
+   "texto": "Os líderes de linha precisam visualizar o painel de paradas no celular. Podem dar permissão?",
+   "previsto": "Acesso",
+   "confianca": 0.453
+  },
+  {
+   "pedido_id": "P012",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Financeiro",
+   "texto": "A carga dos extratos falhou de novo nesta madrugada.",
+   "previsto": "Painel novo",
+   "confianca": 0.304
+  },
+  {
+   "pedido_id": "P013",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "RH",
+   "texto": "Queremos criar um indicador de acidentes de trabalho por unidade.",
+   "previsto": "Painel novo",
+   "confianca": 0.873
+  },
+  {
+   "pedido_id": "P014",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Logística",
+   "texto": "Incluir a coluna de cidade no relatório de entregas.",
+   "previsto": "Ajuste",
+   "confianca": 0.714
+  },
+  {
+   "pedido_id": "P015",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Vendas",
+   "texto": "Retirar os vendedores desligados do ranking.",
+   "previsto": "Acesso",
+   "confianca": 0.27
+  },
+  {
+   "pedido_id": "P016",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Logística",
+   "texto": "O relatório de expedição não carrega, fica girando e dá erro.",
+   "previsto": "Incidente",
+   "confianca": 0.579
+  },
+  {
+   "pedido_id": "P017",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Vendas",
+   "texto": "O relatório de vendas não atualiza desde ontem e a reunião é às 14h.",
+   "previsto": "Incidente",
+   "confianca": 0.797
+  },
+  {
+   "pedido_id": "P018",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Produção",
+   "texto": "A produção da linha 2 está zerada, mas a máquina rodou o dia todo.",
+   "previsto": "Incidente",
+   "confianca": 0.462
+  },
+  {
+   "pedido_id": "P019",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Logística",
+   "texto": "Mostrar o peso em toneladas em vez de quilos no relatório de expedição.",
+   "previsto": "Ajuste",
+   "confianca": 0.412
+  },
+  {
+   "pedido_id": "P020",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Vendas",
+   "texto": "Precisamos de um painel novo com a conversão de visitas em vendas por loja.",
+   "previsto": "Painel novo",
+   "confianca": 0.827
+  },
+  {
+   "pedido_id": "P021",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "RH",
+   "texto": "Retirar os estagiários do cálculo de rotatividade.",
+   "previsto": "Ajuste",
+   "confianca": 0.537
+  },
+  {
+   "pedido_id": "P022",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Financeiro",
+   "texto": "Trocar o nome da conta Diversos para Outras despesas no DRE.",
+   "previsto": "Ajuste",
+   "confianca": 0.518
+  },
+  {
+   "pedido_id": "P023",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Financeiro",
+   "texto": "Buscar a cotação do dólar todos os dias e gravar na tabela de câmbio.",
+   "previsto": "Integração",
+   "confianca": 0.527
+  },
+  {
+   "pedido_id": "P024",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Financeiro",
+   "texto": "Importar os boletos do e-mail para o sistema financeiro sem digitação.",
+   "previsto": "Integração",
+   "confianca": 0.833
+  },
+  {
+   "pedido_id": "P025",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Financeiro",
+   "texto": "Gostaria de um dashboard novo com o orçamento do ano e o que já foi gasto.",
+   "previsto": "Painel novo",
+   "confianca": 0.766
+  },
+  {
+   "pedido_id": "P026",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Financeiro",
+   "texto": "Solicito acesso ao painel de fluxo de caixa.",
+   "previsto": "Acesso",
+   "confianca": 0.473
+  },
+  {
+   "pedido_id": "P027",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "RH",
+   "texto": "Sincronizar o cadastro de colaboradores da folha com o sistema de ponto.",
+   "previsto": "Integração",
+   "confianca": 0.726
+  },
+  {
+   "pedido_id": "P028",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "RH",
+   "texto": "Adicionar o tempo de casa no relatório de colaboradores.",
+   "previsto": "Ajuste",
+   "confianca": 0.51
+  },
+  {
+   "pedido_id": "P029",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Produção",
+   "texto": "Criar relatório de consumo de madeira por modelo de móvel.",
+   "previsto": "Painel novo",
+   "confianca": 0.535
+  },
+  {
+   "pedido_id": "P030",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Vendas",
+   "texto": "As vendas de ontem aparecem duplicadas no ranking.",
+   "previsto": "Incidente",
+   "confianca": 0.748
+  },
+  {
+   "pedido_id": "P031",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Financeiro",
+   "texto": "Perdi meu acesso ao DRE depois que mudei de área.",
+   "previsto": "Acesso",
+   "confianca": 0.806
+  },
+  {
+   "pedido_id": "P032",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Produção",
+   "texto": "Trazer os dados dos sensores das máquinas para o banco de dados.",
+   "previsto": "Integração",
+   "confianca": 0.562
+  },
+  {
+   "pedido_id": "P033",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "RH",
+   "texto": "Montar um relatório novo com os resultados da pesquisa de clima.",
+   "previsto": "Painel novo",
+   "confianca": 0.594
+  },
+  {
+   "pedido_id": "P034",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Vendas",
+   "texto": "Gostaria de um dashboard com o ranking de vendedores por loja e a comparação com a meta do mês.",
+   "previsto": "Painel novo",
+   "confianca": 0.743
+  },
+  {
+   "pedido_id": "P035",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Vendas",
+   "texto": "Trocar o responsável pela área de trabalho de vendas, porque a coordenadora saiu.",
+   "previsto": "Acesso",
+   "confianca": 0.259
+  },
+  {
+   "pedido_id": "P036",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Produção",
+   "texto": "Incluir a linha 5 no painel de produção, igual às outras.",
+   "previsto": "Incidente",
+   "confianca": 0.425
+  },
+  {
+   "pedido_id": "P037",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "RH",
+   "texto": "Conectar o site de vagas ao sistema de recrutamento.",
+   "previsto": "Integração",
+   "confianca": 0.905
+  },
+  {
+   "pedido_id": "P038",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Vendas",
+   "texto": "Remover a permissão de quem saiu da equipe comercial.",
+   "previsto": "Acesso",
+   "confianca": 0.818
+  },
+  {
+   "pedido_id": "P039",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Financeiro",
+   "texto": "Autorizar a auditoria externa a consultar os lançamentos de novembro, só para leitura.",
+   "previsto": "Acesso",
+   "confianca": 0.422
+  },
+  {
+   "pedido_id": "P040",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "RH",
+   "texto": "Trazer os dados do relógio de ponto para a folha de forma automática.",
+   "previsto": "Integração",
+   "confianca": 0.884
+  },
+  {
+   "pedido_id": "P041",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "RH",
+   "texto": "O RH quer enxergar rotatividade e absenteísmo por setor em um relatório único. Ainda não existe nada parecido.",
+   "previsto": "Painel novo",
+   "confianca": 0.716
+  },
+  {
+   "pedido_id": "P042",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Financeiro",
+   "texto": "Liberar o relatório de contas a pagar para a nova analista da controladoria.",
+   "previsto": "Ajuste",
+   "confianca": 0.353
+  },
+  {
+   "pedido_id": "P043",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Vendas",
+   "texto": "Enviar os pedidos do site para o ERP automaticamente, sem digitação.",
+   "previsto": "Integração",
+   "confianca": 0.941
+  },
+  {
+   "pedido_id": "P044",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Produção",
+   "texto": "Receber os desenhos da engenharia direto no sistema da fábrica.",
+   "previsto": "Integração",
+   "confianca": 0.705
+  },
+  {
+   "pedido_id": "P045",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Vendas",
+   "texto": "Liberar o ranking de vendas para os supervisores.",
+   "previsto": "Acesso",
+   "confianca": 0.541
+  },
+  {
+   "pedido_id": "P046",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Logística",
+   "texto": "Alterar a ordem das páginas do painel de estoque.",
+   "previsto": "Ajuste",
+   "confianca": 0.454
+  },
+  {
+   "pedido_id": "P047",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Vendas",
+   "texto": "Aumentar o histórico do relatório de pedidos de 6 para 24 meses.",
+   "previsto": "Ajuste",
+   "confianca": 0.485
+  },
+  {
+   "pedido_id": "P048",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Produção",
+   "texto": "Integrar o sistema de manutenção ao ERP para baixar as peças do estoque.",
+   "previsto": "Integração",
+   "confianca": 0.912
+  },
+  {
+   "pedido_id": "P049",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Financeiro",
+   "texto": "A diretoria quer um painel único com os principais indicadores financeiros.",
+   "previsto": "Painel novo",
+   "confianca": 0.706
+  },
+  {
+   "pedido_id": "P050",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Vendas",
+   "texto": "Ainda não temos um indicador de ticket médio por vendedor. Conseguem montar?",
+   "previsto": "Painel novo",
+   "confianca": 0.889
+  },
+  {
+   "pedido_id": "P051",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "RH",
+   "texto": "O relatório de ponto não atualiza há três dias.",
+   "previsto": "Incidente",
+   "confianca": 0.68
+  },
+  {
+   "pedido_id": "P052",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Produção",
+   "texto": "Enviar as leituras da balança para o relatório de qualidade sem passar por planilha.",
+   "previsto": "Ajuste",
+   "confianca": 0.236
+  },
+  {
+   "pedido_id": "P053",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Vendas",
+   "texto": "Quero criar um relatório de clientes que não compram há mais de seis meses.",
+   "previsto": "Painel novo",
+   "confianca": 0.637
+  },
+  {
+   "pedido_id": "P054",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Vendas",
+   "texto": "Na tela de metas, separar loja física de e-commerce.",
+   "previsto": "Acesso",
+   "confianca": 0.321
+  },
+  {
+   "pedido_id": "P055",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Logística",
+   "texto": "Preciso de licença para abrir o relatório de estoque.",
+   "previsto": "Acesso",
+   "confianca": 0.694
+  },
+  {
+   "pedido_id": "P056",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Financeiro",
+   "texto": "A nova coordenadora precisa de permissão para ver as despesas da filial.",
+   "previsto": "Acesso",
+   "confianca": 0.583
+  },
+  {
+   "pedido_id": "P057",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Logística",
+   "texto": "Separar frete próprio e terceirizado no gráfico que já existe.",
+   "previsto": "Ajuste",
+   "confianca": 0.535
+  },
+  {
+   "pedido_id": "P058",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Vendas",
+   "texto": "Precisamos que os leads do formulário do site entrem direto no CRM.",
+   "previsto": "Integração",
+   "confianca": 0.437
+  },
+  {
+   "pedido_id": "P059",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "RH",
+   "texto": "Remover o acesso de um colaborador desligado aos relatórios de pessoal.",
+   "previsto": "Acesso",
+   "confianca": 0.342
+  },
+  {
+   "pedido_id": "P060",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Produção",
+   "texto": "Criar indicador de refugo por linha de montagem, com histórico de 12 meses.",
+   "previsto": "Painel novo",
+   "confianca": 0.582
+  },
+  {
+   "pedido_id": "P061",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Logística",
+   "texto": "O saldo de estoque do depósito precisa chegar ao site a cada hora.",
+   "previsto": "Incidente",
+   "confianca": 0.51
+  },
+  {
+   "pedido_id": "P062",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Produção",
+   "texto": "O encarregado perdeu a permissão do painel de refugo.",
+   "previsto": "Acesso",
+   "confianca": 0.43
+  },
+  {
+   "pedido_id": "P063",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Logística",
+   "texto": "Hoje controlo as entregas atrasadas em planilha. Dá para criar uma visão no BI com atraso por transportadora?",
+   "previsto": "Painel novo",
+   "confianca": 0.704
+  },
+  {
+   "pedido_id": "P064",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Vendas",
+   "texto": "Incluir o desconto médio na tabela do relatório de vendas.",
+   "previsto": "Ajuste",
+   "confianca": 0.536
+  },
+  {
+   "pedido_id": "P065",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Logística",
+   "texto": "O painel de entregas abre em branco desde cedo.",
+   "previsto": "Incidente",
+   "confianca": 0.534
+  },
+  {
+   "pedido_id": "P066",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Produção",
+   "texto": "Mudar a meta de refugo de 4% para 3% no painel da fábrica a partir de janeiro.",
+   "previsto": "Ajuste",
+   "confianca": 0.402
+  },
+  {
+   "pedido_id": "P067",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "RH",
+   "texto": "Hoje acompanho o banco de horas em planilha e queria um painel para isso.",
+   "previsto": "Painel novo",
+   "confianca": 0.734
+  },
+  {
+   "pedido_id": "P068",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Financeiro",
+   "texto": "Alterar o cálculo da margem para descontar o frete, conforme combinado com a controladoria.",
+   "previsto": "Ajuste",
+   "confianca": 0.356
+  },
+  {
+   "pedido_id": "P069",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "RH",
+   "texto": "Enviar os desligamentos da folha para o sistema de acessos todos os dias.",
+   "previsto": "Integração",
+   "confianca": 0.958
+  },
+  {
+   "pedido_id": "P070",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Vendas",
+   "texto": "Dá erro ao exportar o ranking de vendas para Excel.",
+   "previsto": "Acesso",
+   "confianca": 0.436
+  },
+  {
+   "pedido_id": "P071",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Logística",
+   "texto": "Sincronizar o cadastro de endereços entre o site e o sistema de entregas.",
+   "previsto": "Integração",
+   "confianca": 0.835
+  },
+  {
+   "pedido_id": "P072",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Financeiro",
+   "texto": "O painel de fluxo de caixa mostra saldo errado desde segunda.",
+   "previsto": "Incidente",
+   "confianca": 0.422
+  },
+  {
+   "pedido_id": "P073",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Financeiro",
+   "texto": "Conectar o sistema de notas fiscais ao ERP para eliminar o lançamento manual.",
+   "previsto": "Integração",
+   "confianca": 0.915
+  },
+  {
+   "pedido_id": "P074",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Logística",
+   "texto": "Incluir o novo supervisor no grupo de acesso da expedição.",
+   "previsto": "Acesso",
+   "confianca": 0.611
+  },
+  {
+   "pedido_id": "P075",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "RH",
+   "texto": "Integrar o plano de saúde com a folha para calcular os descontos.",
+   "previsto": "Integração",
+   "confianca": 0.575
+  },
+  {
+   "pedido_id": "P076",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Vendas",
+   "texto": "Adicionar filtro de vendedor na página de pedidos.",
+   "previsto": "Ajuste",
+   "confianca": 0.716
+  },
+  {
+   "pedido_id": "P077",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Logística",
+   "texto": "O estoque do site está diferente do estoque do depósito.",
+   "previsto": "Integração",
+   "confianca": 0.555
+  },
+  {
+   "pedido_id": "P078",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Logística",
+   "texto": "Seria útil ter um dashboard das rotas mais caras do mês.",
+   "previsto": "Painel novo",
+   "confianca": 0.736
+  },
+  {
+   "pedido_id": "P079",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Produção",
+   "texto": "Gravar a contagem do leitor de código de barras no banco de dados automaticamente.",
+   "previsto": "Integração",
+   "confianca": 0.678
+  },
+  {
+   "pedido_id": "P080",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Vendas",
+   "texto": "Seria possível ter um relatório de devoluções por motivo? Isso não existe hoje.",
+   "previsto": "Painel novo",
+   "confianca": 0.843
+  },
+  {
+   "pedido_id": "P081",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Produção",
+   "texto": "O relatório de produção está travando e muito lento hoje.",
+   "previsto": "Incidente",
+   "confianca": 0.588
+  },
+  {
+   "pedido_id": "P082",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Vendas",
+   "texto": "O painel de metas está com erro e não abre.",
+   "previsto": "Incidente",
+   "confianca": 0.854
+  },
+  {
+   "pedido_id": "P083",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Financeiro",
+   "texto": "Os valores do câmbio estão zerados hoje.",
+   "previsto": "Integração",
+   "confianca": 0.414
+  },
+  {
+   "pedido_id": "P084",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Produção",
+   "texto": "A carga dos sensores falhou e o painel ficou sem dados.",
+   "previsto": "Incidente",
+   "confianca": 0.427
+  },
+  {
+   "pedido_id": "P085",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Vendas",
+   "texto": "O gerente regional não consegue ver a página de metas. Falta permissão.",
+   "previsto": "Acesso",
+   "confianca": 0.555
+  },
+  {
+   "pedido_id": "P086",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "RH",
+   "texto": "Dar permissão de edição para a analista que vai manter o relatório de treinamento.",
+   "previsto": "Acesso",
+   "confianca": 0.827
+  },
+  {
+   "pedido_id": "P087",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Vendas",
+   "texto": "Integrar o WhatsApp de atendimento ao CRM para registrar as conversas.",
+   "previsto": "Integração",
+   "confianca": 0.573
+  },
+  {
+   "pedido_id": "P088",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Produção",
+   "texto": "Quem aprova a entrada de terceiros no painel da fábrica? Tenho um para cadastrar.",
+   "previsto": "Ajuste",
+   "confianca": 0.323
+  },
+  {
+   "pedido_id": "P089",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Vendas",
+   "texto": "Atualizar os preços do marketplace a partir da tabela do ERP.",
+   "previsto": "Integração",
+   "confianca": 0.522
+  },
+  {
+   "pedido_id": "P090",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Financeiro",
+   "texto": "Aparece mensagem de erro quando abro o relatório de despesas.",
+   "previsto": "Incidente",
+   "confianca": 0.511
+  },
+  {
+   "pedido_id": "P091",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "RH",
+   "texto": "O painel de vagas mostra pessoas que já foram contratadas há meses.",
+   "previsto": "Ajuste",
+   "confianca": 0.369
+  },
+  {
+   "pedido_id": "P092",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "RH",
+   "texto": "Quem libera o acesso ao relatório de treinamento?",
+   "previsto": "Acesso",
+   "confianca": 0.776
+  },
+  {
+   "pedido_id": "P093",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "RH",
+   "texto": "As horas extras aparecem duplicadas no relatório de ponto.",
+   "previsto": "Incidente",
+   "confianca": 0.708
+  },
+  {
+   "pedido_id": "P094",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Financeiro",
+   "texto": "Ordenar as contas do DRE na mesma sequência do balancete.",
+   "previsto": "Incidente",
+   "confianca": 0.354
+  },
+  {
+   "pedido_id": "P095",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Financeiro",
+   "texto": "Criar uma visão de impostos pagos por estado. Hoje isso é feito à mão.",
+   "previsto": "Painel novo",
+   "confianca": 0.852
+  },
+  {
+   "pedido_id": "P096",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Logística",
+   "texto": "Montar um dashboard de ocupação do centro de distribuição, por rua e por turno.",
+   "previsto": "Painel novo",
+   "confianca": 0.891
+  },
+  {
+   "pedido_id": "P097",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Logística",
+   "texto": "O status das entregas parou de chegar das transportadoras.",
+   "previsto": "Integração",
+   "confianca": 0.594
+  },
+  {
+   "pedido_id": "P098",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "RH",
+   "texto": "Precisamos acompanhar as horas de treinamento por colaborador. Conseguem desenvolver um painel?",
+   "previsto": "Painel novo",
+   "confianca": 0.731
+  },
+  {
+   "pedido_id": "P099",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Vendas",
+   "texto": "Alterar a cor das lojas abaixo da meta para vermelho.",
+   "previsto": "Ajuste",
+   "confianca": 0.524
+  },
+  {
+   "pedido_id": "P100",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Vendas",
+   "texto": "Os pedidos de sábado sumiram do dashboard.",
+   "previsto": "Incidente",
+   "confianca": 0.328
+  },
+  {
+   "pedido_id": "P101",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "RH",
+   "texto": "O painel de absenteísmo parou de funcionar depois da última mudança.",
+   "previsto": "Incidente",
+   "confianca": 0.416
+  },
+  {
+   "pedido_id": "P102",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Logística",
+   "texto": "Solicito acesso ao painel de entregas para dois supervisores do turno da noite.",
+   "previsto": "Acesso",
+   "confianca": 0.552
+  },
+  {
+   "pedido_id": "P103",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Logística",
+   "texto": "O custo de frete está errado, aparece dez vezes maior que o normal.",
+   "previsto": "Incidente",
+   "confianca": 0.539
+  },
+  {
+   "pedido_id": "P104",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Logística",
+   "texto": "Não existe relatório de avarias no transporte. Precisamos de um.",
+   "previsto": "Painel novo",
+   "confianca": 0.529
+  },
+  {
+   "pedido_id": "P105",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Logística",
+   "texto": "Enviar as etiquetas do ERP para a transportadora por API.",
+   "previsto": "Integração",
+   "confianca": 0.7
+  },
+  {
+   "pedido_id": "P106",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Financeiro",
+   "texto": "Preciso de licença do BI para dois analistas da controladoria.",
+   "previsto": "Acesso",
+   "confianca": 0.679
+  },
+  {
+   "pedido_id": "P107",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Logística",
+   "texto": "Novo indicador de custo de frete por região, para negociar com as transportadoras.",
+   "previsto": "Painel novo",
+   "confianca": 0.693
+  },
+  {
+   "pedido_id": "P108",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Produção",
+   "texto": "Liberar acesso ao painel da fábrica para o time de manutenção.",
+   "previsto": "Acesso",
+   "confianca": 0.899
+  },
+  {
+   "pedido_id": "P109",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Produção",
+   "texto": "Precisamos de um dashboard de consumo de energia por máquina, que ainda não existe.",
+   "previsto": "Painel novo",
+   "confianca": 0.954
+  },
+  {
+   "pedido_id": "P110",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Produção",
+   "texto": "Aumentar a letra dos números no painel que fica na TV da fábrica.",
+   "previsto": "Incidente",
+   "confianca": 0.374
+  },
+  {
+   "pedido_id": "P111",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Vendas",
+   "texto": "Preciso de acesso ao relatório de metas para o novo gerente de loja.",
+   "previsto": "Acesso",
+   "confianca": 0.887
+  },
+  {
+   "pedido_id": "P112",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Produção",
+   "texto": "Levar as ordens de produção do ERP para o sistema da fábrica em tempo real.",
+   "previsto": "Integração",
+   "confianca": 0.646
+  },
+  {
+   "pedido_id": "P113",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Logística",
+   "texto": "Liberar o painel de estoque para o operador logístico, só leitura.",
+   "previsto": "Acesso",
+   "confianca": 0.521
+  },
+  {
+   "pedido_id": "P114",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Logística",
+   "texto": "Não tenho permissão para abrir o relatório de avarias.",
+   "previsto": "Acesso",
+   "confianca": 0.689
+  },
+  {
+   "pedido_id": "P115",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Produção",
+   "texto": "O gráfico de refugo ficou negativo na semana passada. Impossível.",
+   "previsto": "Ajuste",
+   "confianca": 0.678
+  },
+  {
+   "pedido_id": "P116",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "RH",
+   "texto": "A quantidade de colaboradores no painel está diferente da folha.",
+   "previsto": "Incidente",
+   "confianca": 0.536
+  },
+  {
+   "pedido_id": "P117",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "RH",
+   "texto": "Restringir a visão de salários somente à diretoria.",
+   "previsto": "Painel novo",
+   "confianca": 0.364
+  },
+  {
+   "pedido_id": "P118",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Logística",
+   "texto": "Trocar arquivos de romaneio com o operador logístico de forma automática.",
+   "previsto": "Integração",
+   "confianca": 0.318
+  },
+  {
+   "pedido_id": "P119",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "Produção",
+   "texto": "Preciso de um usuário para o técnico terceirizado consultar as paradas.",
+   "previsto": "Acesso",
+   "confianca": 0.617
+  },
+  {
+   "pedido_id": "P120",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Financeiro",
+   "texto": "Enviar os pagamentos aprovados do ERP direto para o banco.",
+   "previsto": "Integração",
+   "confianca": 0.897
+  },
+  {
+   "pedido_id": "P121",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Financeiro",
+   "texto": "O relatório de inadimplência está muito lento, demora dez minutos para abrir.",
+   "previsto": "Incidente",
+   "confianca": 0.5
+  },
+  {
+   "pedido_id": "P122",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Financeiro",
+   "texto": "A controladoria pede um relatório novo de inadimplência por faixa de atraso.",
+   "previsto": "Painel novo",
+   "confianca": 0.52
+  },
+  {
+   "pedido_id": "P123",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Produção",
+   "texto": "Acrescentar o turno da noite na visão de paradas.",
+   "previsto": "Incidente",
+   "confianca": 0.289
+  },
+  {
+   "pedido_id": "P124",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Vendas",
+   "texto": "Quero uma tela que mostre quais produtos são comprados juntos para apoiar as promoções.",
+   "previsto": "Painel novo",
+   "confianca": 0.378
+  },
+  {
+   "pedido_id": "P125",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Vendas",
+   "texto": "Incluir a equipe do e-commerce no grupo que enxerga o ranking de vendas.",
+   "previsto": "Ajuste",
+   "confianca": 0.586
+  },
+  {
+   "pedido_id": "P126",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Produção",
+   "texto": "O painel de paradas trava quando escolho o turno da noite.",
+   "previsto": "Ajuste",
+   "confianca": 0.344
+  },
+  {
+   "pedido_id": "P127",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "RH",
+   "texto": "O filtro de setor não funciona no relatório de férias.",
+   "previsto": "Ajuste",
+   "confianca": 0.778
+  },
+  {
+   "pedido_id": "P128",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "RH",
+   "texto": "Retirar meu acesso ao relatório de salários, porque mudei de função.",
+   "previsto": "Acesso",
+   "confianca": 0.786
+  },
+  {
+   "pedido_id": "P129",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Logística",
+   "texto": "Meu usuário aparece como bloqueado quando abro o painel de frete.",
+   "previsto": "Incidente",
+   "confianca": 0.733
+  },
+  {
+   "pedido_id": "P130",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "Financeiro",
+   "texto": "Carregar os extratos bancários no sistema financeiro todos os dias de manhã.",
+   "previsto": "Integração",
+   "confianca": 0.819
+  },
+  {
+   "pedido_id": "P131",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Financeiro",
+   "texto": "No relatório de despesas, incluir a coluna de fornecedor e permitir filtro por filial.",
+   "previsto": "Ajuste",
+   "confianca": 0.747
+  },
+  {
+   "pedido_id": "P132",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Financeiro",
+   "texto": "Integrar o sistema de viagens com o contas a pagar.",
+   "previsto": "Integração",
+   "confianca": 0.744
+  },
+  {
+   "pedido_id": "P133",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "RH",
+   "texto": "Renomear o setor Apoio para Serviços Gerais nos relatórios de pessoal.",
+   "previsto": "Acesso",
+   "confianca": 0.53
+  },
+  {
+   "pedido_id": "P134",
+   "lote": 1,
+   "tipo": "Incidente",
+   "area": "Financeiro",
+   "texto": "O total do DRE não bate com o balancete de novembro.",
+   "previsto": "Ajuste",
+   "confianca": 0.329
+  },
+  {
+   "pedido_id": "P135",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Logística",
+   "texto": "Adicionar o campo transportadora no relatório de entregas que já usamos.",
+   "previsto": "Ajuste",
+   "confianca": 0.428
+  },
+  {
+   "pedido_id": "P136",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Vendas",
+   "texto": "Receber automaticamente as vendas das maquininhas de cartão no ERP.",
+   "previsto": "Integração",
+   "confianca": 0.601
+  },
+  {
+   "pedido_id": "P137",
+   "lote": 2,
+   "tipo": "Integração",
+   "area": "Logística",
+   "texto": "Conectar o rastreador dos caminhões ao sistema de entregas.",
+   "previsto": "Integração",
+   "confianca": 0.738
+  },
+  {
+   "pedido_id": "P138",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Logística",
+   "texto": "Incluir filtro de período no painel de estoque.",
+   "previsto": "Ajuste",
+   "confianca": 0.685
+  },
+  {
+   "pedido_id": "P139",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Produção",
+   "texto": "O gerente da fábrica pediu uma visão diária da produção planejada contra a realizada.",
+   "previsto": "Incidente",
+   "confianca": 0.285
+  },
+  {
+   "pedido_id": "P140",
+   "lote": 1,
+   "tipo": "Acesso",
+   "area": "Produção",
+   "texto": "Entrou um engenheiro novo na fábrica e ele precisa entrar no BI.",
+   "previsto": "Ajuste",
+   "confianca": 0.379
+  },
+  {
+   "pedido_id": "P141",
+   "lote": 2,
+   "tipo": "Acesso",
+   "area": "RH",
+   "texto": "Solicito permissão para a nova analista ver o painel de vagas.",
+   "previsto": "Acesso",
+   "confianca": 0.934
+  },
+  {
+   "pedido_id": "P142",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "RH",
+   "texto": "Visão consolidada das vagas abertas e do tempo médio de contratação.",
+   "previsto": "Painel novo",
+   "confianca": 0.337
+  },
+  {
+   "pedido_id": "P143",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "Financeiro",
+   "texto": "Mudar o relatório de contas a receber para mostrar o vencimento primeiro.",
+   "previsto": "Ajuste",
+   "confianca": 0.631
+  },
+  {
+   "pedido_id": "P144",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "Produção",
+   "texto": "O painel de produção mostra só o mês. Precisamos ver também por semana.",
+   "previsto": "Painel novo",
+   "confianca": 0.362
+  },
+  {
+   "pedido_id": "P145",
+   "lote": 2,
+   "tipo": "Incidente",
+   "area": "Vendas",
+   "texto": "O relatório de pedidos parou de atualizar no domingo.",
+   "previsto": "Incidente",
+   "confianca": 0.479
+  },
+  {
+   "pedido_id": "P146",
+   "lote": 1,
+   "tipo": "Ajuste",
+   "area": "RH",
+   "texto": "O relatório de férias precisa mostrar também o nome do gestor.",
+   "previsto": "Ajuste",
+   "confianca": 0.55
+  },
+  {
+   "pedido_id": "P147",
+   "lote": 1,
+   "tipo": "Painel novo",
+   "area": "Produção",
+   "texto": "Queremos medir o tempo de parada das máquinas. Hoje cada líder anota no caderno.",
+   "previsto": "Integração",
+   "confianca": 0.31
+  },
+  {
+   "pedido_id": "P148",
+   "lote": 2,
+   "tipo": "Ajuste",
+   "area": "RH",
+   "texto": "Mostrar o percentual além do número no gráfico de absenteísmo.",
+   "previsto": "Ajuste",
+   "confianca": 0.598
+  },
+  {
+   "pedido_id": "P149",
+   "lote": 1,
+   "tipo": "Integração",
+   "area": "RH",
+   "texto": "Exportar a lista de admitidos para a plataforma de treinamento toda sexta-feira.",
+   "previsto": "Acesso",
+   "confianca": 0.285
+  },
+  {
+   "pedido_id": "P150",
+   "lote": 2,
+   "tipo": "Painel novo",
+   "area": "Logística",
+   "texto": "Desenvolver um painel com o tempo médio entre o pedido e a entrega.",
+   "previsto": "Painel novo",
+   "confianca": 0.727
+  }
+ ]
+}

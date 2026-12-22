@@ -1,0 +1,151 @@
+pedido_id,lote,tipo,area,texto
+P001,2,Ajuste,Produção,Mudar a unidade do relatório de refugo de peças para quilos.
+P002,2,Painel novo,Produção,Quero uma visão nova com a eficiência de cada turno.
+P003,1,Painel novo,Financeiro,"Precisamos de um painel novo para acompanhar o fluxo de caixa por semana, com saldo previsto e realizado."
+P004,2,Incidente,Logística,As entregas de ontem sumiram do painel.
+P005,2,Incidente,Produção,Os números da linha 4 não batem com a contagem da fábrica.
+P006,1,Ajuste,Vendas,Trocar o gráfico de pizza por barras na página de vendas por canal.
+P007,1,Painel novo,Financeiro,Desenvolver dashboard de despesas por centro de custo para a reunião de diretoria.
+P008,2,Ajuste,Financeiro,Acrescentar o ano anterior no gráfico de despesas.
+P009,1,Integração,Logística,Receber o status de entrega das transportadoras por API e gravar na base de pedidos.
+P010,2,Integração,Vendas,Enviar a lista de clientes do ERP para a ferramenta de e-mail marketing.
+P011,1,Acesso,Produção,Os líderes de linha precisam visualizar o painel de paradas no celular. Podem dar permissão?
+P012,1,Incidente,Financeiro,A carga dos extratos falhou de novo nesta madrugada.
+P013,2,Painel novo,RH,Queremos criar um indicador de acidentes de trabalho por unidade.
+P014,2,Ajuste,Logística,Incluir a coluna de cidade no relatório de entregas.
+P015,1,Ajuste,Vendas,Retirar os vendedores desligados do ranking.
+P016,2,Incidente,Logística,"O relatório de expedição não carrega, fica girando e dá erro."
+P017,1,Incidente,Vendas,O relatório de vendas não atualiza desde ontem e a reunião é às 14h.
+P018,1,Incidente,Produção,"A produção da linha 2 está zerada, mas a máquina rodou o dia todo."
+P019,1,Ajuste,Logística,Mostrar o peso em toneladas em vez de quilos no relatório de expedição.
+P020,2,Painel novo,Vendas,Precisamos de um painel novo com a conversão de visitas em vendas por loja.
+P021,2,Ajuste,RH,Retirar os estagiários do cálculo de rotatividade.
+P022,2,Ajuste,Financeiro,Trocar o nome da conta Diversos para Outras despesas no DRE.
+P023,1,Integração,Financeiro,Buscar a cotação do dólar todos os dias e gravar na tabela de câmbio.
+P024,2,Integração,Financeiro,Importar os boletos do e-mail para o sistema financeiro sem digitação.
+P025,2,Painel novo,Financeiro,Gostaria de um dashboard novo com o orçamento do ano e o que já foi gasto.
+P026,2,Acesso,Financeiro,Solicito acesso ao painel de fluxo de caixa.
+P027,1,Integração,RH,Sincronizar o cadastro de colaboradores da folha com o sistema de ponto.
+P028,2,Ajuste,RH,Adicionar o tempo de casa no relatório de colaboradores.
+P029,2,Painel novo,Produção,Criar relatório de consumo de madeira por modelo de móvel.
+P030,2,Incidente,Vendas,As vendas de ontem aparecem duplicadas no ranking.
+P031,1,Acesso,Financeiro,Perdi meu acesso ao DRE depois que mudei de área.
+P032,1,Integração,Produção,Trazer os dados dos sensores das máquinas para o banco de dados.
+P033,2,Painel novo,RH,Montar um relatório novo com os resultados da pesquisa de clima.
+P034,1,Painel novo,Vendas,Gostaria de um dashboard com o ranking de vendedores por loja e a comparação com a meta do mês.
+P035,1,Acesso,Vendas,"Trocar o responsável pela área de trabalho de vendas, porque a coordenadora saiu."
+P036,2,Ajuste,Produção,"Incluir a linha 5 no painel de produção, igual às outras."
+P037,2,Integração,RH,Conectar o site de vagas ao sistema de recrutamento.
+P038,2,Acesso,Vendas,Remover a permissão de quem saiu da equipe comercial.
+P039,1,Acesso,Financeiro,"Autorizar a auditoria externa a consultar os lançamentos de novembro, só para leitura."
+P040,2,Integração,RH,Trazer os dados do relógio de ponto para a folha de forma automática.
+P041,1,Painel novo,RH,O RH quer enxergar rotatividade e absenteísmo por setor em um relatório único. Ainda não existe nada parecido.
+P042,1,Acesso,Financeiro,Liberar o relatório de contas a pagar para a nova analista da controladoria.
+P043,1,Integração,Vendas,"Enviar os pedidos do site para o ERP automaticamente, sem digitação."
+P044,2,Integração,Produção,Receber os desenhos da engenharia direto no sistema da fábrica.
+P045,2,Acesso,Vendas,Liberar o ranking de vendas para os supervisores.
+P046,2,Ajuste,Logística,Alterar a ordem das páginas do painel de estoque.
+P047,1,Ajuste,Vendas,Aumentar o histórico do relatório de pedidos de 6 para 24 meses.
+P048,2,Integração,Produção,Integrar o sistema de manutenção ao ERP para baixar as peças do estoque.
+P049,2,Painel novo,Financeiro,A diretoria quer um painel único com os principais indicadores financeiros.
+P050,2,Painel novo,Vendas,Ainda não temos um indicador de ticket médio por vendedor. Conseguem montar?
+P051,2,Incidente,RH,O relatório de ponto não atualiza há três dias.
+P052,1,Integração,Produção,Enviar as leituras da balança para o relatório de qualidade sem passar por planilha.
+P053,2,Painel novo,Vendas,Quero criar um relatório de clientes que não compram há mais de seis meses.
+P054,1,Ajuste,Vendas,"Na tela de metas, separar loja física de e-commerce."
+P055,1,Acesso,Logística,Preciso de licença para abrir o relatório de estoque.
+P056,2,Acesso,Financeiro,A nova coordenadora precisa de permissão para ver as despesas da filial.
+P057,2,Ajuste,Logística,Separar frete próprio e terceirizado no gráfico que já existe.
+P058,1,Integração,Vendas,Precisamos que os leads do formulário do site entrem direto no CRM.
+P059,1,Acesso,RH,Remover o acesso de um colaborador desligado aos relatórios de pessoal.
+P060,1,Painel novo,Produção,"Criar indicador de refugo por linha de montagem, com histórico de 12 meses."
+P061,1,Integração,Logística,O saldo de estoque do depósito precisa chegar ao site a cada hora.
+P062,2,Acesso,Produção,O encarregado perdeu a permissão do painel de refugo.
+P063,1,Painel novo,Logística,Hoje controlo as entregas atrasadas em planilha. Dá para criar uma visão no BI com atraso por transportadora?
+P064,2,Ajuste,Vendas,Incluir o desconto médio na tabela do relatório de vendas.
+P065,1,Incidente,Logística,O painel de entregas abre em branco desde cedo.
+P066,1,Ajuste,Produção,Mudar a meta de refugo de 4% para 3% no painel da fábrica a partir de janeiro.
+P067,2,Painel novo,RH,Hoje acompanho o banco de horas em planilha e queria um painel para isso.
+P068,1,Ajuste,Financeiro,"Alterar o cálculo da margem para descontar o frete, conforme combinado com a controladoria."
+P069,2,Integração,RH,Enviar os desligamentos da folha para o sistema de acessos todos os dias.
+P070,1,Incidente,Vendas,Dá erro ao exportar o ranking de vendas para Excel.
+P071,2,Integração,Logística,Sincronizar o cadastro de endereços entre o site e o sistema de entregas.
+P072,2,Incidente,Financeiro,O painel de fluxo de caixa mostra saldo errado desde segunda.
+P073,1,Integração,Financeiro,Conectar o sistema de notas fiscais ao ERP para eliminar o lançamento manual.
+P074,2,Acesso,Logística,Incluir o novo supervisor no grupo de acesso da expedição.
+P075,1,Integração,RH,Integrar o plano de saúde com a folha para calcular os descontos.
+P076,2,Ajuste,Vendas,Adicionar filtro de vendedor na página de pedidos.
+P077,1,Incidente,Logística,O estoque do site está diferente do estoque do depósito.
+P078,2,Painel novo,Logística,Seria útil ter um dashboard das rotas mais caras do mês.
+P079,2,Integração,Produção,Gravar a contagem do leitor de código de barras no banco de dados automaticamente.
+P080,1,Painel novo,Vendas,Seria possível ter um relatório de devoluções por motivo? Isso não existe hoje.
+P081,2,Incidente,Produção,O relatório de produção está travando e muito lento hoje.
+P082,2,Incidente,Vendas,O painel de metas está com erro e não abre.
+P083,2,Incidente,Financeiro,Os valores do câmbio estão zerados hoje.
+P084,2,Incidente,Produção,A carga dos sensores falhou e o painel ficou sem dados.
+P085,1,Acesso,Vendas,O gerente regional não consegue ver a página de metas. Falta permissão.
+P086,1,Acesso,RH,Dar permissão de edição para a analista que vai manter o relatório de treinamento.
+P087,2,Integração,Vendas,Integrar o WhatsApp de atendimento ao CRM para registrar as conversas.
+P088,1,Acesso,Produção,Quem aprova a entrada de terceiros no painel da fábrica? Tenho um para cadastrar.
+P089,1,Integração,Vendas,Atualizar os preços do marketplace a partir da tabela do ERP.
+P090,2,Incidente,Financeiro,Aparece mensagem de erro quando abro o relatório de despesas.
+P091,1,Incidente,RH,O painel de vagas mostra pessoas que já foram contratadas há meses.
+P092,2,Acesso,RH,Quem libera o acesso ao relatório de treinamento?
+P093,1,Incidente,RH,As horas extras aparecem duplicadas no relatório de ponto.
+P094,1,Ajuste,Financeiro,Ordenar as contas do DRE na mesma sequência do balancete.
+P095,2,Painel novo,Financeiro,Criar uma visão de impostos pagos por estado. Hoje isso é feito à mão.
+P096,1,Painel novo,Logística,"Montar um dashboard de ocupação do centro de distribuição, por rua e por turno."
+P097,1,Incidente,Logística,O status das entregas parou de chegar das transportadoras.
+P098,1,Painel novo,RH,Precisamos acompanhar as horas de treinamento por colaborador. Conseguem desenvolver um painel?
+P099,2,Ajuste,Vendas,Alterar a cor das lojas abaixo da meta para vermelho.
+P100,1,Incidente,Vendas,Os pedidos de sábado sumiram do dashboard.
+P101,2,Incidente,RH,O painel de absenteísmo parou de funcionar depois da última mudança.
+P102,1,Acesso,Logística,Solicito acesso ao painel de entregas para dois supervisores do turno da noite.
+P103,2,Incidente,Logística,"O custo de frete está errado, aparece dez vezes maior que o normal."
+P104,2,Painel novo,Logística,Não existe relatório de avarias no transporte. Precisamos de um.
+P105,2,Integração,Logística,Enviar as etiquetas do ERP para a transportadora por API.
+P106,2,Acesso,Financeiro,Preciso de licença do BI para dois analistas da controladoria.
+P107,1,Painel novo,Logística,"Novo indicador de custo de frete por região, para negociar com as transportadoras."
+P108,2,Acesso,Produção,Liberar acesso ao painel da fábrica para o time de manutenção.
+P109,2,Painel novo,Produção,"Precisamos de um dashboard de consumo de energia por máquina, que ainda não existe."
+P110,2,Ajuste,Produção,Aumentar a letra dos números no painel que fica na TV da fábrica.
+P111,2,Acesso,Vendas,Preciso de acesso ao relatório de metas para o novo gerente de loja.
+P112,1,Integração,Produção,Levar as ordens de produção do ERP para o sistema da fábrica em tempo real.
+P113,2,Acesso,Logística,"Liberar o painel de estoque para o operador logístico, só leitura."
+P114,2,Acesso,Logística,Não tenho permissão para abrir o relatório de avarias.
+P115,1,Incidente,Produção,O gráfico de refugo ficou negativo na semana passada. Impossível.
+P116,2,Incidente,RH,A quantidade de colaboradores no painel está diferente da folha.
+P117,1,Acesso,RH,Restringir a visão de salários somente à diretoria.
+P118,1,Integração,Logística,Trocar arquivos de romaneio com o operador logístico de forma automática.
+P119,2,Acesso,Produção,Preciso de um usuário para o técnico terceirizado consultar as paradas.
+P120,2,Integração,Financeiro,Enviar os pagamentos aprovados do ERP direto para o banco.
+P121,1,Incidente,Financeiro,"O relatório de inadimplência está muito lento, demora dez minutos para abrir."
+P122,1,Painel novo,Financeiro,A controladoria pede um relatório novo de inadimplência por faixa de atraso.
+P123,1,Ajuste,Produção,Acrescentar o turno da noite na visão de paradas.
+P124,1,Painel novo,Vendas,Quero uma tela que mostre quais produtos são comprados juntos para apoiar as promoções.
+P125,1,Acesso,Vendas,Incluir a equipe do e-commerce no grupo que enxerga o ranking de vendas.
+P126,1,Incidente,Produção,O painel de paradas trava quando escolho o turno da noite.
+P127,1,Incidente,RH,O filtro de setor não funciona no relatório de férias.
+P128,2,Acesso,RH,"Retirar meu acesso ao relatório de salários, porque mudei de função."
+P129,1,Acesso,Logística,Meu usuário aparece como bloqueado quando abro o painel de frete.
+P130,1,Integração,Financeiro,Carregar os extratos bancários no sistema financeiro todos os dias de manhã.
+P131,1,Ajuste,Financeiro,"No relatório de despesas, incluir a coluna de fornecedor e permitir filtro por filial."
+P132,2,Integração,Financeiro,Integrar o sistema de viagens com o contas a pagar.
+P133,1,Ajuste,RH,Renomear o setor Apoio para Serviços Gerais nos relatórios de pessoal.
+P134,1,Incidente,Financeiro,O total do DRE não bate com o balancete de novembro.
+P135,1,Ajuste,Logística,Adicionar o campo transportadora no relatório de entregas que já usamos.
+P136,2,Integração,Vendas,Receber automaticamente as vendas das maquininhas de cartão no ERP.
+P137,2,Integração,Logística,Conectar o rastreador dos caminhões ao sistema de entregas.
+P138,1,Ajuste,Logística,Incluir filtro de período no painel de estoque.
+P139,1,Painel novo,Produção,O gerente da fábrica pediu uma visão diária da produção planejada contra a realizada.
+P140,1,Acesso,Produção,Entrou um engenheiro novo na fábrica e ele precisa entrar no BI.
+P141,2,Acesso,RH,Solicito permissão para a nova analista ver o painel de vagas.
+P142,1,Painel novo,RH,Visão consolidada das vagas abertas e do tempo médio de contratação.
+P143,2,Ajuste,Financeiro,Mudar o relatório de contas a receber para mostrar o vencimento primeiro.
+P144,1,Ajuste,Produção,O painel de produção mostra só o mês. Precisamos ver também por semana.
+P145,2,Incidente,Vendas,O relatório de pedidos parou de atualizar no domingo.
+P146,1,Ajuste,RH,O relatório de férias precisa mostrar também o nome do gestor.
+P147,1,Painel novo,Produção,Queremos medir o tempo de parada das máquinas. Hoje cada líder anota no caderno.
+P148,2,Ajuste,RH,Mostrar o percentual além do número no gráfico de absenteísmo.
+P149,1,Integração,RH,Exportar a lista de admitidos para a plataforma de treinamento toda sexta-feira.
+P150,2,Painel novo,Logística,Desenvolver um painel com o tempo médio entre o pedido e a entrega.

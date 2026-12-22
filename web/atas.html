@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atas de reunião: cada ação com dono, prazo e prova | Portfólio de IA</title>
+<meta name="description" content="IA que transforma a transcrição de uma reunião em ações, decisões e riscos.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/bi.css">
+<link rel="stylesheet" href="assets/ia.css">
+</head>
+<body>
+<div class="casca">
+<header class="topo"><a href="../index.html">Portfólio de IA · Fernando Leal</a><nav aria-label="Projetos"><a href="triagem.html">Triagem</a><a href="documentos.html">Documentos</a><a href="atas.html" aria-current="page">Atas</a><a href="previsao.html">Previsão</a></nav></header>
+<main>
+<h1>Atas de reunião: cada ação com dono, prazo e prova</h1>
+<p class="sub">A IA lê a transcrição e separa ações, decisões e riscos. Cada item aponta a fala que o comprova, e o que ficou sem dono ou prazo aparece como pendência.</p>
+<div class="filtros" id="demo"><label>Reunião<select id="qual"></select></label></div>
+<div class="kpis q4" id="kpis"></div>
+<div class="duas igual">
+<section class="painel"><h2>O que saiu da reunião</h2><p class="nota">Selecione um item para ver a fala que o comprova.</p><ul class="itens" id="itens"></ul></section>
+<section class="painel"><h2>Transcrição</h2><p class="nota" id="quem"></p><div id="falas"></div></section>
+</div>
+<div class="secao"><h2>Por que usar IA aqui</h2><p>O ponto de comparação são regras simples, que procuram palavras como “vou”, “decidido” e datas. Elas acham a maioria das falas importantes, mas erram quem ficou responsável e até quando.</p></div>
+<div class="grade"><section class="cartao g12" id="c1"></section></div>
+<div class="secao"><h2>Como eu conduziria a entrega</h2></div>
+<div class="painel"><table class="gestao"><tbody><tr><th scope="row">Problema</th><td>A reunião termina e as pendências se perdem. Quando alguém cobra, ninguém lembra quem assumiu.</td></tr><tr><th scope="row">Papel da IA</th><td>Escrever o rascunho da ata. O responsável pela reunião confere e envia.</td></tr><tr><th scope="row">Critério para avançar</th><td>Nenhum item sem fala que o comprove. Dono ou prazo em dúvida fica em branco e vira pergunta.</td></tr><tr><th scope="row">Riscos e controles</th><td>O código confere se o trecho citado existe na transcrição, se o dono estava na reunião e se o prazo é válido. Gravar reunião exige avisar os participantes.</td></tr><tr><th scope="row">Limite deste teste</th><td>São só duas reuniões, e as regras foram escritas por quem já conhecia as falas. O resultado delas é otimista.</td></tr></tbody></table></div>
+</main>
+<footer class="rodape">As respostas da IA nesta tela foram escritas pelo Claude durante a construção do portfólio e salvas. A página não chama nenhuma IA. Dados fictícios. O teste das regras simples é real. <a href="https://github.com/lealhenriquefernando/portfolio-ia/tree/main/projetos/atas">Ver o código deste projeto</a>.</footer>
+</div>
+<script src="assets/bi.js"></script>
+<script src="assets/ia.js"></script>
+<script>
+IA.iniciar(async () => {
+  const { esc, el, data } = IA, { num, pct } = BI, [d, demo] = await Promise.all([IA.json("atas"), IA.json("demonstracoes")]);
+  let sel = 0, r; const qual = el("qual"); qual.innerHTML = d.reunioes.map((x, i) => `<option value="${i}">${esc(x.titulo)}</option>`).join("");
+  const classe = { "Ação": "", "Decisão": "decisao", "Risco": "decisao" };
+  function mostrar() { r = d.reunioes[+qual.value]; const it = demo.atas[r.id], n = (t) => it.filter((i) => i.tipo === t).length;
+    BI.kpis(el("kpis"), [{ rotulo: "Ações", valor: num(n("Ação")), nota: "tarefas combinadas" }, { rotulo: "Decisões", valor: num(n("Decisão")), nota: "escolhas fechadas" }, { rotulo: "Riscos", valor: num(n("Risco")), nota: "podem atrapalhar a entrega" }, { rotulo: "Para resolver", valor: num(it.filter((i) => i.pendencias.length).length), nota: "ação sem dono e sem prazo" }]);
+    el("itens").innerHTML = it.map((i, k) => `<li><button type="button" class="item" data-k="${k}" aria-pressed="${k === sel}"><span class="selo ${classe[i.tipo]}">${i.tipo}</span> ${i.pendencias.map((p) => `<span class="selo aviso">${p}</span>`).join(" ")}<span class="t">${esc(i.texto)}</span>${i.dono ? `<span class="m">${esc(i.dono)}, até ${data(i.prazo)}</span>` : ""}</button></li>`).join("");
+    el("quem").textContent = `${data(r.data)} · ${r.participantes.join(", ")}`;
+    const a = it[sel]; el("falas").innerHTML = r.falas.map(([q, f], k) => { let t = esc(f); if (k === a.fala) t = t.replace(esc(a.trecho), (m) => `<mark>${m}</mark>`); return `<div class="fala${k === a.fala ? " ativa" : ""}"><b>${esc(q)}</b>${t}</div>`; }).join(""); }
+  qual.onchange = () => { sel = 0; mostrar(); };
+  el("itens").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; sel = +b.dataset.k; mostrar(); el("itens").querySelectorAll("button")[sel].focus(); };
+  mostrar();
+  const g = d.regras, it = [{ nome: "Encontrou a fala e o tipo certos", v: [g.certos / g.esperados], extra: [`${g.certos} de ${g.esperados} itens`] }, { nome: "Ação com dono e prazo certos", v: [g.acoes_completas / g.acoes], extra: [`${g.acoes_completas} de ${g.acoes} ações`] }];
+  BI.cartao("c1", { titulo: "Regras simples acham a fala, mas perdem o responsável", nota: `Acerto das regras nas duas reuniões: ${g.certos} de ${g.esperados} itens e ${g.acoes_completas} de ${g.acoes} ações completas.`, desenhar: BI.barras(it, [{ nome: "Acerto", cor: "--s1" }], { f: (v) => pct(v, 0), e: 230, passo: 46 }) });
+});
+</script>
+</body>
+</html>

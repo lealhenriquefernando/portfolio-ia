@@ -1,0 +1,520 @@
+{
+ "politicas": [
+  {
+   "id": "VIA-1",
+   "documento": "Política de viagens",
+   "titulo": "Antecedência",
+   "texto": "Passagens aéreas devem ser pedidas com pelo menos 14 dias de antecedência. Pedidos fora desse prazo precisam da aprovação do diretor da área."
+  },
+  {
+   "id": "VIA-2",
+   "documento": "Política de viagens",
+   "titulo": "Hospedagem",
+   "texto": "O limite de hospedagem é de R$ 380 por noite em capitais e de R$ 260 nas demais cidades. O café da manhã deve estar incluído na diária."
+  },
+  {
+   "id": "VIA-3",
+   "documento": "Política de viagens",
+   "titulo": "Alimentação",
+   "texto": "Em viagem, o colaborador pode gastar até R$ 120 por dia com refeições. Bebidas alcoólicas não são reembolsadas."
+  },
+  {
+   "id": "VIA-4",
+   "documento": "Política de viagens",
+   "titulo": "Carro próprio",
+   "texto": "O uso de carro próprio a serviço é pago a R$ 1,30 por quilômetro rodado. Pedágio e estacionamento são reembolsados à parte, com recibo."
+  },
+  {
+   "id": "REE-1",
+   "documento": "Política de reembolso",
+   "titulo": "Prazo para pedir",
+   "texto": "A prestação de contas deve ser enviada em até 10 dias corridos após a despesa ou o fim da viagem. Depois disso, o pedido depende de justificativa do gestor."
+  },
+  {
+   "id": "REE-2",
+   "documento": "Política de reembolso",
+   "titulo": "Pagamento",
+   "texto": "Reembolsos aprovados até quarta-feira são pagos na sexta-feira da mesma semana. Os demais entram no pagamento da semana seguinte."
+  },
+  {
+   "id": "REE-3",
+   "documento": "Política de reembolso",
+   "titulo": "Comprovantes",
+   "texto": "Toda despesa acima de R$ 30 exige nota fiscal ou recibo com CNPJ. Fatura de cartão de crédito não serve como comprovante."
+  },
+  {
+   "id": "HOM-1",
+   "documento": "Política de trabalho remoto",
+   "titulo": "Dias por semana",
+   "texto": "Colaboradores administrativos podem trabalhar de casa até três dias por semana, conforme acordo com o gestor. A terça-feira é o dia presencial de todas as equipes."
+  },
+  {
+   "id": "HOM-2",
+   "documento": "Política de trabalho remoto",
+   "titulo": "Equipamento",
+   "texto": "A empresa fornece notebook, monitor e cadeira para quem trabalha de casa. O colaborador assina um termo de responsabilidade e devolve os itens no desligamento."
+  },
+  {
+   "id": "HOM-3",
+   "documento": "Política de trabalho remoto",
+   "titulo": "Trabalho fora do país",
+   "texto": "Trabalhar de outro país exige autorização prévia do RH e do Jurídico e é limitado a 30 dias por ano."
+  },
+  {
+   "id": "FER-1",
+   "documento": "Política de férias",
+   "titulo": "Marcação",
+   "texto": "As férias devem ser marcadas com 45 dias de antecedência no portal do RH e aprovadas pelo gestor."
+  },
+  {
+   "id": "FER-2",
+   "documento": "Política de férias",
+   "titulo": "Divisão",
+   "texto": "As férias podem ser divididas em até três períodos. Um deles precisa ter pelo menos 14 dias corridos e os outros, no mínimo 5 dias cada."
+  },
+  {
+   "id": "FER-3",
+   "documento": "Política de férias",
+   "titulo": "Período bloqueado",
+   "texto": "Equipes de loja e de logística não tiram férias entre 15 de novembro e 31 de dezembro, por causa da alta temporada."
+  },
+  {
+   "id": "COM-1",
+   "documento": "Política de compras",
+   "titulo": "Cotações",
+   "texto": "Compras acima de R$ 5.000 exigem três cotações de fornecedores diferentes. Abaixo desse valor, basta uma cotação."
+  },
+  {
+   "id": "COM-2",
+   "documento": "Política de compras",
+   "titulo": "Alçadas de aprovação",
+   "texto": "O gestor aprova compras de até R$ 10.000. O diretor aprova até R$ 80.000. Acima disso, a decisão é do comitê executivo."
+  },
+  {
+   "id": "COM-3",
+   "documento": "Política de compras",
+   "titulo": "Novo fornecedor",
+   "texto": "O cadastro de um fornecedor novo leva até 5 dias úteis e depende de certidões negativas e dados bancários da empresa."
+  },
+  {
+   "id": "SEG-1",
+   "documento": "Política de segurança da informação",
+   "titulo": "Senhas",
+   "texto": "As senhas devem ter no mínimo 12 caracteres e não podem ser compartilhadas. A autenticação em duas etapas é obrigatória no e-mail e no ERP."
+  },
+  {
+   "id": "SEG-2",
+   "documento": "Política de segurança da informação",
+   "titulo": "Incidentes",
+   "texto": "Perda de notebook, clique em link suspeito ou vazamento de dados devem ser comunicados ao time de segurança em até 2 horas."
+  },
+  {
+   "id": "SEG-3",
+   "documento": "Política de segurança da informação",
+   "titulo": "Dispositivos externos",
+   "texto": "Pen drives e HDs externos são bloqueados nos computadores da empresa. Arquivos grandes devem ser enviados pela nuvem corporativa."
+  },
+  {
+   "id": "IA-1",
+   "documento": "Política de uso de IA",
+   "titulo": "Ferramentas permitidas",
+   "texto": "Somente as ferramentas de IA homologadas pela TI podem ser usadas no trabalho. A lista fica no portal interno e é revisada a cada trimestre."
+  },
+  {
+   "id": "IA-2",
+   "documento": "Política de uso de IA",
+   "titulo": "Dados proibidos",
+   "texto": "É proibido inserir dados pessoais, salários, contratos ou informações de clientes em ferramentas de IA sem aprovação do time de privacidade."
+  },
+  {
+   "id": "IA-3",
+   "documento": "Política de uso de IA",
+   "titulo": "Revisão humana",
+   "texto": "Todo conteúdo gerado por IA que chega a clientes ou apoia uma decisão sobre pessoas precisa de revisão humana registrada."
+  }
+ ],
+ "linhas": [
+  {
+   "pergunta": "Quantos dias por semana posso fazer home office?",
+   "esperada": "HOM-1",
+   "fontes": [
+    "HOM-1",
+    "REE-2",
+    "FER-2"
+   ],
+   "cobertura": 0.225
+  },
+  {
+   "pergunta": "Qual é o valor máximo da diária de hotel em capital?",
+   "esperada": "VIA-2",
+   "fontes": [
+    "VIA-2",
+    "COM-1",
+    "VIA-1"
+   ],
+   "cobertura": 0.345
+  },
+  {
+   "pergunta": "Quanto a empresa paga por quilômetro no carro próprio?",
+   "esperada": "VIA-4",
+   "fontes": [
+    "VIA-4",
+    "VIA-1",
+    "VIA-2"
+   ],
+   "cobertura": 0.681
+  },
+  {
+   "pergunta": "Com quanta antecedência preciso marcar as férias?",
+   "esperada": "FER-1",
+   "fontes": [
+    "FER-1",
+    "VIA-1",
+    "FER-2"
+   ],
+   "cobertura": 0.641
+  },
+  {
+   "pergunta": "Posso dividir minhas férias em quantos períodos?",
+   "esperada": "FER-2",
+   "fontes": [
+    "FER-2",
+    "FER-3",
+    "FER-1"
+   ],
+   "cobertura": 1.0
+  },
+  {
+   "pergunta": "Quem aprova uma compra de R$ 50 mil?",
+   "esperada": "COM-2",
+   "fontes": [
+    "COM-2",
+    "REE-3",
+    "COM-1"
+   ],
+   "cobertura": 0.286
+  },
+  {
+   "pergunta": "Preciso de quantas cotações para uma compra de R$ 7.000?",
+   "esperada": "COM-1",
+   "fontes": [
+    "COM-1",
+    "COM-2",
+    "REE-3"
+   ],
+   "cobertura": 1.0
+  },
+  {
+   "pergunta": "Perdi meu notebook, o que eu faço?",
+   "esperada": "SEG-2",
+   "fontes": [
+    "SEG-2",
+    "HOM-2",
+    "VIA-1"
+   ],
+   "cobertura": 0.367
+  },
+  {
+   "pergunta": "Posso colocar dados de clientes em uma ferramenta de IA?",
+   "esperada": "IA-2",
+   "fontes": [
+    "IA-2",
+    "IA-1",
+    "IA-3"
+   ],
+   "cobertura": 0.682
+  },
+  {
+   "pergunta": "Quando o reembolso cai na conta?",
+   "esperada": "REE-2",
+   "fontes": [
+    "REE-1",
+    "REE-2",
+    "VIA-3"
+   ],
+   "cobertura": 0.521
+  },
+  {
+   "pergunta": "Qual o prazo para prestar contas depois da viagem?",
+   "esperada": "REE-1",
+   "fontes": [
+    "REE-1",
+    "VIA-1",
+    "VIA-3"
+   ],
+   "cobertura": 1.0
+  },
+  {
+   "pergunta": "Fatura do cartão vale como comprovante?",
+   "esperada": "REE-3",
+   "fontes": [
+    "REE-3",
+    "COM-1",
+    "COM-2"
+   ],
+   "cobertura": 1.0
+  },
+  {
+   "pergunta": "Posso trabalhar da casa dos meus pais em Portugal?",
+   "esperada": "HOM-3",
+   "fontes": [
+    "HOM-3",
+    "HOM-2",
+    "HOM-1"
+   ],
+   "cobertura": 0.419
+  },
+  {
+   "pergunta": "A empresa dá cadeira para quem trabalha de casa?",
+   "esperada": "HOM-2",
+   "fontes": [
+    "HOM-2",
+    "HOM-1",
+    "HOM-3"
+   ],
+   "cobertura": 1.0
+  },
+  {
+   "pergunta": "Quanto posso gastar com comida em viagem?",
+   "esperada": "VIA-3",
+   "fontes": [
+    "VIA-3",
+    "VIA-2",
+    "VIA-4"
+   ],
+   "cobertura": 0.521
+  },
+  {
+   "pergunta": "Quem trabalha na loja pode tirar férias em dezembro?",
+   "esperada": "FER-3",
+   "fontes": [
+    "FER-3",
+    "HOM-3",
+    "FER-1"
+   ],
+   "cobertura": 0.574
+  },
+  {
+   "pergunta": "Quanto tempo demora para cadastrar um fornecedor novo?",
+   "esperada": "COM-3",
+   "fontes": [
+    "COM-3",
+    "FER-3",
+    "COM-1"
+   ],
+   "cobertura": 0.528
+  },
+  {
+   "pergunta": "Qual o tamanho mínimo da senha?",
+   "esperada": "SEG-1",
+   "fontes": [
+    "SEG-1",
+    "FER-2",
+    "VIA-1"
+   ],
+   "cobertura": 0.564
+  },
+  {
+   "pergunta": "Posso usar pen drive?",
+   "esperada": "SEG-3",
+   "fontes": [
+    "SEG-3",
+    "VIA-1",
+    "VIA-2"
+   ],
+   "cobertura": 0.588
+  },
+  {
+   "pergunta": "Quais ferramentas de IA são permitidas?",
+   "esperada": "IA-1",
+   "fontes": [
+    "IA-1",
+    "IA-2",
+    "IA-3"
+   ],
+   "cobertura": 1.0
+  },
+  {
+   "pergunta": "Texto feito por IA precisa de revisão antes de ir para o cliente?",
+   "esperada": "IA-3",
+   "fontes": [
+    "IA-3",
+    "IA-2",
+    "IA-1"
+   ],
+   "cobertura": 0.292
+  },
+  {
+   "pergunta": "Até quando devo comprar a passagem de avião?",
+   "esperada": "VIA-1",
+   "fontes": [
+    "VIA-1",
+    "REE-3",
+    "COM-1"
+   ],
+   "cobertura": 0.227
+  },
+  {
+   "pergunta": "Qual é o valor do vale-refeição?",
+   "esperada": null,
+   "fontes": [
+    "VIA-3",
+    "COM-1",
+    "VIA-1"
+   ],
+   "cobertura": 0.5
+  },
+  {
+   "pergunta": "A empresa paga academia?",
+   "esperada": null,
+   "fontes": [
+    "VIA-1",
+    "VIA-2",
+    "VIA-3"
+   ],
+   "cobertura": 0
+  },
+  {
+   "pergunta": "Quantos dias de licença-paternidade eu tenho?",
+   "esperada": null,
+   "fontes": [
+    "HOM-1",
+    "FER-2",
+    "FER-1"
+   ],
+   "cobertura": 0.128
+  },
+  {
+   "pergunta": "Posso levar meu cachorro ao escritório?",
+   "esperada": null,
+   "fontes": [
+    "VIA-1",
+    "VIA-2",
+    "VIA-3"
+   ],
+   "cobertura": 0
+  },
+  {
+   "pergunta": "Quando sai o bônus anual?",
+   "esperada": null,
+   "fontes": [
+    "VIA-1",
+    "VIA-2",
+    "VIA-3"
+   ],
+   "cobertura": 0
+  },
+  {
+   "pergunta": "Qual é o horário do refeitório?",
+   "esperada": null,
+   "fontes": [
+    "VIA-3",
+    "VIA-1",
+    "VIA-2"
+   ],
+   "cobertura": 0.416
+  },
+  {
+   "pergunta": "Como peço aumento de salário?",
+   "esperada": null,
+   "fontes": [
+    "IA-2",
+    "VIA-1",
+    "VIA-2"
+   ],
+   "cobertura": 0.263
+  },
+  {
+   "pergunta": "A empresa tem estacionamento para visitantes?",
+   "esperada": null,
+   "fontes": [
+    "VIA-4",
+    "VIA-1",
+    "VIA-2"
+   ],
+   "cobertura": 0.416
+  }
+ ],
+ "resumo": {
+  "perguntas": 30,
+  "com_resposta": 22,
+  "sem_resposta": 8,
+  "primeira": 21,
+  "tres": 22,
+  "recusas_certas": 3,
+  "certos": 24,
+  "corte": 0.15
+ },
+ "vazias": [
+  "a",
+  "ao",
+  "aos",
+  "as",
+  "ate",
+  "com",
+  "como",
+  "da",
+  "das",
+  "de",
+  "do",
+  "dos",
+  "e",
+  "ela",
+  "ele",
+  "em",
+  "empresa",
+  "essa",
+  "esse",
+  "esta",
+  "este",
+  "eu",
+  "faco",
+  "foi",
+  "isso",
+  "mais",
+  "menos",
+  "meu",
+  "meus",
+  "minha",
+  "minhas",
+  "muito",
+  "na",
+  "nas",
+  "no",
+  "nos",
+  "o",
+  "onde",
+  "os",
+  "ou",
+  "para",
+  "pode",
+  "podem",
+  "por",
+  "posso",
+  "pra",
+  "precisa",
+  "preciso",
+  "quais",
+  "qual",
+  "quando",
+  "quantas",
+  "quanto",
+  "quantos",
+  "que",
+  "quem",
+  "sao",
+  "se",
+  "sem",
+  "ser",
+  "seu",
+  "sua",
+  "tem",
+  "tenho",
+  "ter",
+  "um",
+  "uma",
+  "umas",
+  "uns",
+  "vale"
+ ]
+}

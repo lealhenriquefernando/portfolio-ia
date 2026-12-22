@@ -1,0 +1,270 @@
+{
+ "origem": "Respostas escritas pelo Claude Opus 5.6 durante a construção do portfólio, seguindo as instruções de cada projeto. Não são medição de desempenho.",
+ "triagem": [
+  {
+   "pedido_id": "P017",
+   "titulo": "Relatório de vendas parado desde ontem",
+   "tipo": "Incidente",
+   "area": "Vendas",
+   "urgencia": "Alta",
+   "motivo": "Não atualiza desde ontem e há reunião às 14h.",
+   "perguntas": [
+    "Qual é o nome exato do relatório?",
+    "A reunião das 14h é hoje?"
+   ],
+   "precisa_de_pessoa": false
+  },
+  {
+   "pedido_id": "P063",
+   "titulo": "Painel de entregas atrasadas por transportadora",
+   "tipo": "Painel novo",
+   "area": "Logística",
+   "urgencia": "Média",
+   "motivo": "O controle hoje é feito em planilha e ainda não existe no BI.",
+   "perguntas": [
+    "Em qual sistema ficam a data prometida e a data da entrega?",
+    "A partir de quantos dias a entrega conta como atrasada?"
+   ],
+   "precisa_de_pessoa": false
+  },
+  {
+   "pedido_id": "P068",
+   "titulo": "Descontar o frete no cálculo da margem",
+   "tipo": "Ajuste",
+   "area": "Financeiro",
+   "urgencia": "Média",
+   "motivo": "Muda uma regra de cálculo em relatório que já existe.",
+   "perguntas": [
+    "A mudança vale para os meses já fechados?",
+    "Quem da controladoria aprova a nova fórmula?"
+   ],
+   "precisa_de_pessoa": true
+  },
+  {
+   "pedido_id": "P117",
+   "titulo": "Restringir a visão de salários à diretoria",
+   "tipo": "Acesso",
+   "area": "RH",
+   "urgencia": "Média",
+   "motivo": "O pedido trata de permissão e envolve dado de salário.",
+   "perguntas": [
+    "Quem tem acesso hoje e deve perder a permissão?"
+   ],
+   "precisa_de_pessoa": true
+  },
+  {
+   "pedido_id": "P061",
+   "titulo": "Enviar o saldo do depósito ao site a cada hora",
+   "tipo": "Integração",
+   "area": "Logística",
+   "urgencia": "Média",
+   "motivo": "Pede troca de dados entre depósito e site a cada hora.",
+   "perguntas": [
+    "O que o site deve mostrar se uma carga falhar?"
+   ],
+   "precisa_de_pessoa": false
+  },
+  {
+   "pedido_id": "P088",
+   "titulo": "Aprovar acesso de terceiro ao painel da fábrica",
+   "tipo": "Acesso",
+   "area": "Produção",
+   "urgencia": "Baixa",
+   "motivo": "Pergunta quem aprova e quer cadastrar um terceiro.",
+   "perguntas": [
+    "De qual empresa é o terceiro?",
+    "Até quando ele precisa do acesso?"
+   ],
+   "precisa_de_pessoa": true
+  }
+ ],
+ "documentos": [
+  {
+   "pergunta": "Quantos dias por semana posso fazer home office?",
+   "resposta": "Até três dias por semana, se você for da área administrativa e combinar com o gestor. A terça-feira é presencial para todas as equipes.",
+   "fontes": [
+    "HOM-1"
+   ]
+  },
+  {
+   "pergunta": "Quem aprova uma compra de R$ 50 mil?",
+   "resposta": "O diretor. Ele aprova compras de até R$ 80.000, e o gestor só vai até R$ 10.000.",
+   "fontes": [
+    "COM-2"
+   ]
+  },
+  {
+   "pergunta": "Quando o reembolso cai na conta?",
+   "resposta": "Se for aprovado até quarta-feira, na sexta da mesma semana. Se for aprovado depois, entra no pagamento da semana seguinte.",
+   "fontes": [
+    "REE-2"
+   ]
+  },
+  {
+   "pergunta": "Posso trabalhar da casa dos meus pais em Portugal?",
+   "resposta": "Pode, por até 30 dias por ano. Antes, você precisa da autorização do RH e do Jurídico.",
+   "fontes": [
+    "HOM-3"
+   ]
+  },
+  {
+   "pergunta": "Perdi meu notebook, o que eu faço?",
+   "resposta": "Avise o time de segurança em até 2 horas.",
+   "fontes": [
+    "SEG-2"
+   ]
+  },
+  {
+   "pergunta": "Qual é o valor do vale-refeição?",
+   "resposta": "Não encontrei isso nas políticas.",
+   "fontes": []
+  }
+ ],
+ "atas": {
+  "R1": [
+   {
+    "tipo": "Ação",
+    "texto": "Publicar a versão de homologação",
+    "dono": "Caio",
+    "prazo": "2026-11-18",
+    "fala": 1,
+    "trecho": "Eu publico a versão de homologação até 18/11.",
+    "pendencias": []
+   },
+   {
+    "tipo": "Ação",
+    "texto": "Validar os números das lojas físicas",
+    "dono": "Renata",
+    "prazo": "2026-11-20",
+    "fala": 2,
+    "trecho": "Consigo validar os números das lojas físicas até 20/11.",
+    "pendencias": []
+   },
+   {
+    "tipo": "Ação",
+    "texto": "Validar os números do e-commerce",
+    "dono": null,
+    "prazo": null,
+    "fala": 4,
+    "trecho": "Alguém do e-commerce precisa validar",
+    "pendencias": [
+     "Definir dono",
+     "Definir prazo"
+    ]
+   },
+   {
+    "tipo": "Risco",
+    "texto": "A base do marketplace atrasa dois dias e o painel pode abrir com número velho",
+    "dono": null,
+    "prazo": null,
+    "fala": 5,
+    "trecho": "a base do marketplace chega com dois dias de atraso",
+    "pendencias": []
+   },
+   {
+    "tipo": "Decisão",
+    "texto": "Lançar a primeira versão sem o marketplace, com aviso na tela",
+    "dono": null,
+    "prazo": null,
+    "fala": 6,
+    "trecho": "a primeira versão sai sem o marketplace, com um aviso na tela",
+    "pendencias": []
+   },
+   {
+    "tipo": "Ação",
+    "texto": "Abrir chamado com o marketplace para reduzir o atraso",
+    "dono": "Otávio",
+    "prazo": "2026-11-16",
+    "fala": 8,
+    "trecho": "Vou abrir um chamado com o marketplace",
+    "pendencias": []
+   },
+   {
+    "tipo": "Ação",
+    "texto": "Avisar a diretoria sobre a mudança de escopo",
+    "dono": "Marina",
+    "prazo": "2026-11-17",
+    "fala": 9,
+    "trecho": "Eu aviso a diretoria sobre a mudança de escopo até 17/11.",
+    "pendencias": []
+   }
+  ],
+  "R2": [
+   {
+    "tipo": "Ação",
+    "texto": "Terminar os testes de carga",
+    "dono": "Igor",
+    "prazo": "2026-11-27",
+    "fala": 1,
+    "trecho": "Eu termino os testes de carga até 27/11.",
+    "pendencias": []
+   },
+   {
+    "tipo": "Risco",
+    "texto": "O time do depósito está sem treinamento e pode continuar usando a planilha",
+    "dono": null,
+    "prazo": null,
+    "fala": 2,
+    "trecho": "O time do depósito está sem treinamento.",
+    "pendencias": []
+   },
+   {
+    "tipo": "Ação",
+    "texto": "Preparar o material de treinamento",
+    "dono": "Paula",
+    "prazo": "2026-11-30",
+    "fala": 4,
+    "trecho": "Deixo o material pronto até 30/11",
+    "pendencias": []
+   },
+   {
+    "tipo": "Ação",
+    "texto": "Treinar os dois turnos do depósito",
+    "dono": "Paula",
+    "prazo": "2026-12-02",
+    "fala": 4,
+    "trecho": "treino os dois turnos em 02/12",
+    "pendencias": []
+   },
+   {
+    "tipo": "Risco",
+    "texto": "Não há plano de volta se a integração falhar na virada",
+    "dono": null,
+    "prazo": null,
+    "fala": 5,
+    "trecho": "não temos plano de volta se a integração falhar no sábado",
+    "pendencias": []
+   },
+   {
+    "tipo": "Ação",
+    "texto": "Escrever o plano de volta e enviar para Helena",
+    "dono": "Igor",
+    "prazo": "2026-11-28",
+    "fala": 6,
+    "trecho": "escreve o plano de volta e me manda até 28/11",
+    "pendencias": []
+   },
+   {
+    "tipo": "Decisão",
+    "texto": "Adiar a virada para janeiro se os testes de carga não passarem até 27/11",
+    "dono": null,
+    "prazo": null,
+    "fala": 8,
+    "trecho": "se os testes de carga não passarem até 27/11, adiamos a virada para janeiro",
+    "pendencias": []
+   },
+   {
+    "tipo": "Ação",
+    "texto": "Comunicar as lojas sobre a virada",
+    "dono": null,
+    "prazo": null,
+    "fala": 10,
+    "trecho": "vou confirmar com o marketing quem assume",
+    "pendencias": [
+     "Definir dono",
+     "Definir prazo"
+    ]
+   }
+  ]
+ }
+}

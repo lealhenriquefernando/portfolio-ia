@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Previsão de entrega: uma data com o risco à vista | Portfólio de IA</title>
+<meta name="description" content="Simulação e machine learning para prever prazos e risco de atraso.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/bi.css">
+<link rel="stylesheet" href="assets/ia.css">
+</head>
+<body>
+<div class="casca">
+<header class="topo"><a href="../index.html">Portfólio de IA · Fernando Leal</a><nav aria-label="Projetos"><a href="triagem.html">Triagem</a><a href="documentos.html">Documentos</a><a href="atas.html">Atas</a><a href="previsao.html" aria-current="page">Previsão</a></nav></header>
+<main>
+<h1>Previsão de entrega: uma data com o risco à vista</h1>
+<p class="sub">Em vez de prometer uma data pela média, a simulação usa o ritmo recente do time e mostra a chance de cumprir cada data. Um modelo aponta quais demandas têm mais risco de atrasar.</p>
+<div class="duas" id="demo">
+<section class="painel"><h2>Quando a fila termina?</h2><p class="nota">Início em 30/11/2026, com o ritmo das últimas semanas.</p>
+<label class="campo">Demandas na fila <output id="vfila"></output><input type="range" id="fila" min="10" max="120" step="5" value="100"></label>
+<label class="campo">Semanas de histórico <output id="vjan"></output><input type="range" id="jan" min="6" max="26" step="1" value="12"></label>
+<label class="campo">Certeza desejada<select id="certeza"><option value="50">50%: aposta</option><option value="70">70%: meta interna</option><option value="85" selected>85%: compromisso com o cliente</option><option value="95">95%: prazo sem folga</option></select></label>
+<p class="nota" id="frase"></p></section>
+<section class="cartao" id="c1"></section>
+</div>
+<div class="secao"><h2>Dá para confiar na previsão?</h2><p id="volta"></p></div>
+<div class="grade"><section class="cartao g12" id="c2"></section></div>
+<div class="secao"><h2>Qual demanda merece atenção primeiro?</h2><p>O modelo aprendeu com as entregas até junho de 2026 e foi testado nas entregas de julho a novembro.</p></div>
+<div class="duas">
+<section class="painel"><h2>Monte uma demanda</h2><p class="nota">O risco muda conforme as características.</p>
+<label class="campo">Tamanho em pontos<select id="pontos"><option>1</option><option>2</option><option>3</option><option selected>5</option><option>8</option><option>13</option></select></label>
+<label class="campo">Time<select id="time"><option>Dados</option><option selected>Integrações</option><option>Aplicações</option></select></label>
+<label class="campo">Depende de outra área ou fornecedor?<select id="externa"><option value="1">Sim</option><option value="0">Não</option></select></label>
+<label class="campo">O escopo está claro?<select id="escopo"><option value="0">Não</option><option value="1">Sim</option></select></label>
+<label class="campo">Demandas em paralelo no time <output id="vpar"></output><input type="range" id="par" min="1" max="12" value="6"></label></section>
+<section class="painel"><h2>Risco de atraso</h2><div class="risco" id="risco" aria-live="polite"></div><p id="leitura"></p><h3>O que mais reduz o risco desta demanda</h3><ul id="alavancas"></ul><h3>Resultado do teste</h3><p id="teste"></p></section>
+</div>
+<div class="secao"><h2>Como eu conduziria a entrega</h2></div>
+<div class="painel"><table class="gestao"><tbody><tr><th scope="row">Problema</th><td>A data prometida costuma ser a média do passado. Quando ela falha, a conversa vira cobrança.</td></tr><tr><th scope="row">Uso na rotina</th><td>Revisar a previsão toda semana com o cliente. Levar as demandas de maior risco para a reunião de planejamento.</td></tr><tr><th scope="row">Critério para avançar</th><td>Acertar o passado antes de prometer o futuro: a certeza de 85% precisa se confirmar em cerca de 85% das semanas testadas.</td></tr><tr><th scope="row">Riscos e controles</th><td>O modelo serve para ajudar a demanda, não para avaliar pessoas. Por isso ele não usa o nome de quem executa.</td></tr><tr><th scope="row">Limite deste teste</th><td>O histórico é fictício e foi gerado com regras conhecidas, o que facilita o acerto. Com dados reais, o resultado tende a cair.</td></tr></tbody></table></div>
+</main>
+<footer class="rodape">Dados fictícios, de janeiro de 2025 a novembro de 2026, gerados por script. As simulações rodam no seu navegador. <a href="https://github.com/lealhenriquefernando/portfolio-ia/tree/main/projetos/previsao">Ver o código deste projeto</a>.</footer>
+</div>
+<script src="assets/bi.js"></script>
+<script src="assets/ia.js"></script>
+<script>
+IA.iniciar(async () => {
+  const { el, data } = IA, { num, pct } = BI, d = await IA.json("previsao"), R = d.risco, T = d.teste;
+  const fim = (n) => { const x = new Date(Date.UTC(2026, 10, 30)); x.setUTCDate(x.getUTCDate() + 7 * n - 3); return data(x.toISOString().slice(0, 10)); };
+  function prever() { const fila = +el("fila").value, j = +el("jan").value, c = +el("certeza").value; el("vfila").textContent = fila; el("vjan").textContent = j;
+    const v = d.vazao.slice(-j), s = IA.simular(v, fila), n = s[Math.ceil(s.length * c / 100) - 1], md = Math.ceil(fila / (BI.soma(v, (x) => x) / j)), chance = s.filter((x) => x <= md).length / s.length;
+    const x = [], q = []; for (let k = s[0]; k <= s[Math.floor(s.length * .995)]; k++) { x.push(k); q.push(s.filter((y) => y === k).length / s.length); }
+    el("frase").innerHTML = `Pela média, a promessa seria <b>${fim(md)}</b>, com ${pct(chance, 0)} de chance de cumprir.`;
+    const se = [{ nome: "Até a data", v: x.map((k, i) => k <= n ? q[i] : 0), cor: "--s1" }, { nome: "Depois da data", v: x.map((k, i) => k > n ? q[i] : 0), cor: "--mudo" }];
+    BI.cartao("c1", { titulo: `Com ${c}% de certeza, a fila termina até ${fim(n)}`, nota: `Chance de terminar em cada número de semanas. Resultado de ${num(s.length)} simulações.`, legenda: BI.legenda(se), tabela: { colunas: [{ t: "Semanas" }, { t: "Termina até" }, { t: "Chance", n: 1, f: pct }], linhas: x.map((k, i) => [k, fim(k), q[i]]) }, desenhar: pilha(x, q, n) }); }
+  // Uma coluna por número de semanas, colorida conforme a certeza escolhida.
+  const pilha = (x, q, n) => (L) => { const A = 270, m = { e: 44, d: 8, t: 12, b: 42 }, mx = Math.max(...q), w = (L - m.e - m.d) / x.length, y = (v) => A - m.b - (A - m.b - m.t) * v / mx, passo = mx > .4 ? .2 : mx > .16 ? .1 : .05, pulo = Math.ceil(x.length / ((L - m.e) / 34)); let o = "";
+    for (let v = 0; v <= mx + 1e-9; v += passo) o += `<line x1="${m.e}" x2="${L - m.d}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grade)"/><text x="${m.e - 8}" y="${y(v) + 4}" text-anchor="end">${pct(v, 0)}</text>`;
+    x.forEach((k, i) => { const l = Math.min(46, w - 3), cx = m.e + w * (i + .5); o += `<rect x="${cx - l / 2}" y="${y(q[i])}" width="${l}" height="${A - m.b - y(q[i])}" rx="${Math.min(4, l / 3)}" fill="var(${k <= n ? "--s1" : "--mudo"})"/>` + (i % pulo ? "" : `<text x="${cx}" y="${A - m.b + 17}" text-anchor="middle">${k}</text>`) + `<rect class="alvo" x="${cx - w / 2}" y="${m.t}" width="${w}" height="${A - m.b - m.t}" data-d="&lt;b&gt;${k} semanas, até ${fim(k)}&lt;/b&gt;&lt;br&gt;${pct(q[i])} das simulações"/>`; });
+    return `<svg viewBox="0 0 ${L} ${A}" height="${A}" role="img" aria-label="Distribuição das simulações por número de semanas">${o}<text x="${(L + m.e) / 2}" y="${A - 4}" text-anchor="middle">Semanas até terminar</text></svg>`; };
+  ["fila", "jan", "certeza"].forEach((i) => el(i).addEventListener("input", prever)); prever();
+  el("volta").textContent = `A previsão foi refeita em ${T.rodadas} semanas do passado, para uma fila de 40 demandas, usando só os dados anteriores a cada uma.`;
+  const it = [["Data pela média", T.media], ["Data com 85% de certeza", T.p85]].map(([nome, n]) => ({ nome, v: [n / T.rodadas], extra: [`${n} de ${T.rodadas} semanas`] }));
+  BI.cartao("c2", { titulo: `A data pela média falhou em ${T.rodadas - T.media} das ${T.rodadas} semanas. A de 85%, em ${T.rodadas - T.p85}`, nota: "Parcela das semanas em que a fila terminou dentro da data prevista. As semanas se sobrepõem, então não são testes independentes.", desenhar: BI.barras(it, [{ nome: "Cumpriu a data", cor: "--s1" }], { f: (v) => pct(v, 0), e: 180, passo: 44 }) });
+  const chance = (o) => 1 / (1 + Math.exp(-(R.base + R.pesos.pontos * o.pontos + R.pesos.dependencia_externa * o.externa + R.pesos.escopo_claro * o.escopo + R.pesos.em_paralelo * o.par + R.times[o.time])));
+  function risco() { const o = { pontos: +el("pontos").value, time: el("time").value, externa: +el("externa").value, escopo: +el("escopo").value, par: +el("par").value }, p = chance(o); el("vpar").textContent = o.par;
+    el("risco").textContent = pct(p, 0); el("leitura").textContent = p >= R.corte_alto ? "Está no grupo de maior risco. Vale tratar antes de começar." : "Está fora do grupo de maior risco. Siga com o acompanhamento normal.";
+    const op = [!o.escopo && ["Fechar o escopo antes de começar", { ...o, escopo: 1 }], o.externa && ["Resolver a dependência externa", { ...o, externa: 0 }], o.par > 3 && ["Limitar o time a 3 demandas em paralelo", { ...o, par: 3 }], o.pontos > 3 && ["Dividir em partes de até 3 pontos", { ...o, pontos: 3 }]].filter(Boolean).map(([t, n]) => [t, chance(n)]).sort((a, b) => a[1] - b[1]);
+    el("alavancas").innerHTML = op.length ? op.map(([t, v]) => `<li>${t}: cai para ${pct(v, 0)}</li>`).join("") : "<li>Nenhuma ação óbvia: a demanda já está bem preparada.</li>"; }
+  ["pontos", "time", "externa", "escopo", "par"].forEach((i) => el(i).addEventListener("input", risco)); risco();
+  el("teste").textContent = `Das ${R.teste} demandas testadas, ${pct(R.atraso_geral, 0)} atrasaram. Nas ${R.alto_n} que o modelo apontou como mais arriscadas, foram ${pct(R.atraso_alto, 0)}. Esse grupo concentrou ${R.alto_atrasos} dos ${R.atrasos} atrasos.`;
+});
+</script>
+</body>
+</html>

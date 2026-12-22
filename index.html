@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fernando Leal | Portfólio de IA</title>
+<meta name="description" content="Quatro projetos de IA para gestão de demandas, documentos, reuniões e prazos, com teste, limite e controle.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="web/assets/bi.css">
+<style>
+.abre{padding:40px 0 36px;max-width:820px}
+.abre h1{font-size:clamp(30px,5vw,46px);margin:0 0 14px}
+.abre p{font-size:18px;color:var(--tinta2);margin:0;max-width:62ch}
+.bi{display:grid;grid-template-columns:7fr 5fr;gap:32px;align-items:center;padding:32px 0;border-top:1px solid var(--linha)}
+.bi img{display:block;width:100%;height:auto;border:1px solid var(--linha);border-radius:10px}
+.bi h2{font-size:24px;line-height:1.25;margin:0 0 8px;letter-spacing:-.01em}
+.bi p{margin:0 0 14px;color:var(--tinta2);max-width:52ch}.bi p b{color:var(--tinta)}
+.acoes{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.acoes .p{background:var(--acao);color:var(--dentro);padding:9px 16px;border-radius:6px;text-decoration:none;font-weight:600}
+@media(max-width:820px){.bi{grid-template-columns:1fr;gap:18px}.abre{padding:24px 0}}
+</style>
+</head>
+<body>
+<div class="casca">
+<header class="topo"><span>Fernando Leal</span><nav><a href="https://lealhenriquefernando.github.io/portfolio-bi/">Portfólio de BI</a><a href="https://github.com/lealhenriquefernando/portfolio-ia/blob/main/GOVERNANCA.md">Governança</a><a href="https://github.com/lealhenriquefernando/portfolio-ia">Código no GitHub</a></nav></header>
+<main>
+<section class="abre">
+<h1>IA que passa no teste antes de entrar na rotina</h1>
+<p>Sou gerente de projetos, product manager e agile master na área de dados e analytics. Estes quatro projetos mostram como levo uma ideia de IA até a entrega: problema claro, teste medido e uma pessoa no controle.</p>
+</section>
+<section class="bi"><a href="web/triagem.html"><img src="imagens/triagem.png" width="1280" height="760" alt="Triagem com a ficha sugerida pela IA e botões de aprovação"></a><div>
+<h2>Triagem de demandas</h2><p>A IA lê o pedido, classifica e pergunta o que falta. Uma pessoa aprova. No teste com um classificador simples, exigir 60% de confiança <b>reduziu os erros de 31 para 3</b>, mas mandou 81 dos 150 pedidos para revisão.</p>
+<div class="acoes"><a class="p" href="web/triagem.html">Abrir projeto</a><a href="https://github.com/lealhenriquefernando/portfolio-ia/tree/main/projetos/triagem">Código</a></div></div></section>
+<section class="bi"><a href="web/documentos.html"><img src="imagens/documentos.png" width="1280" height="760" loading="lazy" alt="Assistente com a resposta e o trecho da política usado"></a><div>
+<h2>Assistente de políticas</h2><p>Responde com a fonte ou diz que não sabe. A busca <b>achou o trecho certo nas 22 perguntas</b> que tinham resposta, mas só recusou 3 das 8 que não tinham.</p>
+<div class="acoes"><a class="p" href="web/documentos.html">Abrir projeto</a><a href="https://github.com/lealhenriquefernando/portfolio-ia/tree/main/projetos/documentos">Código</a></div></div></section>
+<section class="bi"><a href="web/atas.html"><img src="imagens/atas.png" width="1280" height="760" loading="lazy" alt="Ata com ações à esquerda e a transcrição à direita"></a><div>
+<h2>Atas de reunião</h2><p>Transforma a conversa em ações, decisões e riscos. <b>Cada item aponta a fala que o comprova</b>, e ação sem dono ou prazo vira pendência.</p>
+<div class="acoes"><a class="p" href="web/atas.html">Abrir projeto</a><a href="https://github.com/lealhenriquefernando/portfolio-ia/tree/main/projetos/atas">Código</a></div></div></section>
+<section class="bi"><a href="web/previsao.html"><img src="imagens/previsao.png" width="1280" height="760" loading="lazy" alt="Previsão com o gráfico de simulações e a data provável"></a><div>
+<h2>Previsão de entrega</h2><p>Mostra a chance de cumprir cada data. A data pela média falhou em 24 de 83 semanas testadas. <b>A data com 85% de certeza falhou em 12.</b></p>
+<div class="acoes"><a class="p" href="web/previsao.html">Abrir projeto</a><a href="https://github.com/lealhenriquefernando/portfolio-ia/tree/main/projetos/previsao">Código</a></div></div></section>
+</main>
+<footer class="rodape">Todos os dados são fictícios. Nenhuma informação vem de empresas ou clientes reais. As respostas de IA mostradas nas telas foram salvas, e as páginas não chamam nenhuma IA.</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Assistente de políticas: responde com a fonte ou diz que não sabe | Portfólio de IA</title>
+<meta name="description" content="Assistente que responde perguntas sobre políticas internas citando o trecho usado.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/bi.css">
+<link rel="stylesheet" href="assets/ia.css">
+</head>
+<body>
+<div class="casca">
+<header class="topo"><a href="../index.html">Portfólio de IA · Fernando Leal</a><nav aria-label="Projetos"><a href="triagem.html">Triagem</a><a href="documentos.html" aria-current="page">Documentos</a><a href="atas.html">Atas</a><a href="previsao.html">Previsão</a></nav></header>
+<main>
+<h1>Assistente de políticas: responde com a fonte ou diz que não sabe</h1>
+<p class="sub">Colaboradores perguntam em linguagem comum. O assistente busca nas políticas da empresa, responde citando o trecho e recusa quando a resposta não está lá.</p>
+<div class="duas igual" id="demo">
+<section class="painel"><h2>Faça uma pergunta</h2><p class="nota">Os exemplos têm resposta da IA salva. Para outras perguntas, a página mostra os trechos que a busca encontra.</p>
+<form class="linha" id="form"><input type="text" id="q" aria-label="Pergunta" autocomplete="off" placeholder="Ex.: posso usar pen drive?"><button class="principal">Buscar</button></form>
+<h3>Exemplos</h3><div class="escolhas" id="exemplos"></div></section>
+<section class="painel" id="saida" aria-live="polite"></section>
+</div>
+<div class="secao"><h2>O que o teste mostrou</h2><p>A busca, sem IA, passou por 30 perguntas com resposta conhecida: 22 que as políticas respondem e 8 que não respondem.</p></div>
+<div class="kpis q3" id="kpis"></div>
+<section class="painel" style="overflow-x:auto"><h2>Perguntas que a busca errou</h2><p class="nota">Ela acha palavras parecidas, mas não percebe quando o assunto é outro.</p><div id="erros"></div></section>
+<div class="secao"><h2>Como eu conduziria a entrega</h2></div>
+<div class="painel"><table class="gestao"><tbody><tr><th scope="row">Problema</th><td>As regras existem, mas estão espalhadas em documentos longos. O RH e o Financeiro respondem as mesmas dúvidas todos os dias.</td></tr><tr><th scope="row">Papel da IA</th><td>A busca encontra o trecho. A IA lê os três melhores, responde em linguagem simples e decide se eles respondem mesmo à pergunta.</td></tr><tr><th scope="row">Critério para avançar</th><td>Toda resposta precisa ter fonte. Recusar uma pergunta é aceitável, e inventar uma regra reprova a versão.</td></tr><tr><th scope="row">Riscos e controles</th><td>Resposta sem citação é descartada por código. Documento vencido gera resposta errada, então cada política precisa de dono e data de revisão.</td></tr><tr><th scope="row">Próximo passo</th><td>Medir as mesmas 30 perguntas com a IA e comparar as recusas. O código está pronto e precisa de uma chave de API.</td></tr></tbody></table></div>
+</main>
+<footer class="rodape">As respostas da IA nesta tela foram escritas pelo Claude durante a construção do portfólio e salvas. A página não chama nenhuma IA. Dados fictícios. A busca roda de verdade no seu navegador. <a href="https://github.com/lealhenriquefernando/portfolio-ia/tree/main/projetos/documentos">Ver o código deste projeto</a>.</footer>
+</div>
+<script src="assets/bi.js"></script>
+<script src="assets/ia.js"></script>
+<script>
+IA.iniciar(async () => {
+  const { esc, el } = IA, { num } = BI, [d, demo] = await Promise.all([IA.json("documentos"), IA.json("demonstracoes")]);
+  const buscar = IA.busca(d.politicas, d.vazias), salvas = new Map(demo.documentos.map((x) => [IA.normalizar(x.pergunta), x]));
+  el("exemplos").innerHTML = demo.documentos.map((x) => `<button type="button">${esc(x.pergunta)}</button>`).join("");
+  function perguntar(q) { q = q.trim(); if (!q) return; el("q").value = q; const s = salvas.get(IA.normalizar(q)), achados = buscar(q).filter((a) => a.pontos > 0);
+    [...el("exemplos").children].forEach((b) => b.setAttribute("aria-pressed", b.textContent === q));
+    const topo = s ? `<h2>Resposta da IA</h2><p class="resposta">${esc(s.resposta)}</p><p class="nota">${s.fontes.length ? "Fonte: " + s.fontes.map((f) => { const t = d.politicas.find((p) => p.id === f); return esc(`${t.documento}, ${t.titulo}`); }).join("; ") : "Os trechos encontrados falam de outros assuntos, então a IA recusa em vez de adivinhar."}</p>`
+      : `<h2>Trechos para a sua pergunta</h2><p class="nota">Esta pergunta não tem resposta da IA salva. Com a chave de API, a IA leria estes trechos para responder ou recusar.</p>`;
+    const cit = (a) => s?.fontes.includes(a.t.id);
+    el("saida").innerHTML = topo + (s ? `<h3>Trechos que a busca encontrou</h3>` : "") + (achados.length ? achados.map((a) => `<div class="trecho${cit(a) ? " citado" : ""}"><div class="r"><b>${esc(a.t.documento)}, ${esc(a.t.titulo)}</b>${cit(a) ? " · usado na resposta" : ""}</div><p>${a.t.texto.split(/(\s+)/).map((w) => { const n = IA.normalizar(w); return n && !d.vazias.includes(n) && a.tem.includes(n.slice(0, 5)) ? `<mark>${esc(w)}</mark>` : esc(w); }).join("")}</p></div>`).join("") : `<p>Nenhum trecho tem palavras da pergunta.</p>`); }
+  el("exemplos").onclick = (e) => { if (e.target.tagName === "BUTTON") perguntar(e.target.textContent); };
+  el("form").onsubmit = (e) => { e.preventDefault(); perguntar(el("q").value); };
+  perguntar(demo.documentos[0].pergunta);
+  const r = d.resumo, nome = (f) => { const p = d.politicas.find((x) => x.id === f); return p ? `${p.documento}, ${p.titulo}` : "Não está nas políticas"; };
+  BI.kpis(el("kpis"), [{ rotulo: "Trecho certo em primeiro lugar", valor: `${r.primeira} de ${r.com_resposta}`, nota: "perguntas com resposta" }, { rotulo: "Trecho certo entre os três enviados à IA", valor: `${r.tres} de ${r.com_resposta}`, nota: "perguntas com resposta" }, { rotulo: "Recusas corretas, só com a busca", valor: `${r.recusas_certas} de ${r.sem_resposta}`, nota: "perguntas sem resposta" }]);
+  const er = d.linhas.filter((l) => (l.cobertura >= r.corte ? l.fontes[0] : null) !== l.esperada);
+  el("erros").innerHTML = `<table><thead><tr><th>Pergunta</th><th>Esperado</th><th>A busca trouxe</th></tr></thead><tbody>${er.map((l) => `<tr><td>${esc(l.pergunta)}</td><td>${esc(nome(l.esperada))}</td><td>${esc(nome(l.fontes[0]))}</td></tr>`).join("")}</tbody></table>`;
+});
+</script>
+</body>
+</html>

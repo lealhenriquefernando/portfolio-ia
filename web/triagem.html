@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Triagem de demandas: o que a IA pode decidir sozinha | Portfólio de IA</title>
+<meta name="description" content="IA que lê pedidos, classifica e pede aprovação antes de registrar.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/bi.css">
+<link rel="stylesheet" href="assets/ia.css">
+</head>
+<body>
+<div class="casca">
+<header class="topo"><a href="../index.html">Portfólio de IA · Fernando Leal</a><nav aria-label="Projetos"><a href="triagem.html" aria-current="page">Triagem</a><a href="documentos.html">Documentos</a><a href="atas.html">Atas</a><a href="previsao.html">Previsão</a></nav></header>
+<main>
+<h1>Triagem de demandas: o que a IA pode decidir sozinha</h1>
+<p class="sub">Pedidos chegam em texto livre, incompletos e em qualquer formato. A IA organiza e pergunta o que falta. Uma pessoa aprova antes de o pedido entrar na fila.</p>
+<div class="duas" id="demo">
+<section class="painel"><h2>Escolha um pedido</h2><p class="nota">Seis exemplos dos 150 da base.</p><div class="escolhas" id="pedidos"></div></section>
+<section class="painel" id="ficha" aria-live="polite"></section>
+</div>
+<div class="secao"><h2>Quanto dá para automatizar sem perder o controle</h2><p>Um classificador simples leu os 150 pedidos e informou a confiança em cada um. Mova o limite: acima dele o pedido segue sozinho, abaixo vai para revisão.</p></div>
+<div class="painel" style="margin-bottom:16px"><label class="campo" style="margin:0">Confiança mínima para seguir sem revisão <output id="vcorte"></output><input type="range" id="corte" min="30" max="90" step="5" value="60"></label></div>
+<div class="kpis q4" id="kpis"></div>
+<div class="grade"><section class="cartao g7" id="c1"></section><section class="cartao g5" id="c2"></section></div>
+<div class="secao"><h2>Como eu conduziria a entrega</h2></div>
+<div class="painel"><table class="gestao"><tbody><tr><th scope="row">Problema</th><td>Pedido mal descrito vira retrabalho: alguém precisa ler, classificar e voltar ao solicitante.</td></tr><tr><th scope="row">Primeira entrega</th><td>A IA sugere e a pessoa aprova todos os pedidos. Nada segue sozinho até o erro ser medido com pedidos reais.</td></tr><tr><th scope="row">Critério para avançar</th><td>Definido com a área antes do teste. Exemplo: no máximo 5 erros a cada 100 pedidos que seguem sozinhos.</td></tr><tr><th scope="row">Riscos e controles</th><td>Dado pessoal e salário sempre vão para uma pessoa. O texto do pedido é tratado como dado, então uma ordem escrita dentro dele não deve ser seguida.</td></tr><tr><th scope="row">Limite deste teste</th><td>Os 150 pedidos são fictícios e mais bem escritos do que os reais. Só com os 75 pedidos de texto mais variado, o acerto cai para 37%. Eu refaria a medição com pedidos da empresa antes de decidir.</td></tr></tbody></table></div>
+</main>
+<footer class="rodape">As respostas da IA nesta tela foram escritas pelo Claude durante a construção do portfólio e salvas. A página não chama nenhuma IA. Dados fictícios. A medição do classificador é real: cada pedido foi avaliado por um modelo que não o viu no treino. <a href="https://github.com/lealhenriquefernando/portfolio-ia/tree/main/projetos/triagem">Ver o código deste projeto</a>.</footer>
+</div>
+<script src="assets/bi.js"></script>
+<script src="assets/ia.js"></script>
+<script>
+IA.iniciar(async () => {
+  const { esc, el } = IA, { num, pct } = BI, [base, demo] = await Promise.all([IA.json("triagem"), IA.json("demonstracoes")]);
+  const texto = new Map(base.linhas.map((l) => [l.pedido_id, l.texto])), feito = {}; let atual = 0;
+  const TIPOS = ["Painel novo", "Ajuste", "Integração", "Acesso", "Incidente"];
+  function mostrar() {
+    el("pedidos").innerHTML = demo.triagem.map((d, i) => `<button type="button" aria-pressed="${i === atual}" data-i="${i}">${esc(texto.get(d.pedido_id))}</button>`).join("");
+    const d = demo.triagem[atual], f = feito[atual];
+    el("ficha").innerHTML = `<h2>${esc(d.titulo)}</h2>${d.precisa_de_pessoa ? `<span class="selo aviso">Pede atenção de uma pessoa</span>` : ""}
+<dl class="ficha"><dt><label for="tipo">Tipo</label></dt><dd><select id="tipo"${f ? " disabled" : ""}>${TIPOS.map((t) => `<option${t === (f?.tipo ?? d.tipo) ? " selected" : ""}>${t}</option>`).join("")}</select></dd><dt>Área</dt><dd>${d.area}</dd><dt>Urgência</dt><dd>${d.urgencia}</dd><dt>Por quê</dt><dd>${esc(d.motivo)}</dd></dl>
+<h3>O que perguntar antes de começar</h3><ul>${d.perguntas.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
+${f ? `<p><b>${f.texto}</b></p><div class="botoes"><button type="button" data-a="desfazer">Desfazer</button></div>` : `<div class="botoes"><button type="button" class="principal" data-a="aprovar">Aprovar e registrar</button><button type="button" data-a="devolver">Devolver ao solicitante</button></div>`}`;
+  }
+  el("pedidos").onclick = (e) => { const b = e.target.closest("button"); if (b) { atual = +b.dataset.i; mostrar(); el("pedidos").children[atual].focus(); } };
+  el("ficha").onclick = (e) => { const a = e.target.dataset.a; if (!a) return; const d = demo.triagem[atual], t = el("tipo").value;
+    if (a === "desfazer") delete feito[atual]; else feito[atual] = { tipo: t, texto: a === "aprovar" ? (t === d.tipo ? "Registrado como a IA sugeriu." : `Registrado como ${t}. A correção fica guardada para medir a IA.`) : "Devolvido com as perguntas acima." };
+    mostrar(); el("ficha").querySelector("[data-a]").focus(); };
+  mostrar();
+  const L = base.linhas.map((l) => ({ ...l, certo: l.tipo === l.previsto })), cortes = Array.from({ length: 13 }, (_, i) => 30 + i * 5);
+  const em = (c) => { const s = L.filter((l) => l.confianca >= c / 100); return { so: s.length, erros: s.filter((l) => !l.certo).length }; };
+  function medir() { const c = +el("corte").value, r = em(c); el("vcorte").textContent = c + "%";
+    BI.kpis(el("kpis"), [{ rotulo: "Seguem sozinhos", valor: num(r.so), nota: pct(r.so / L.length, 0) + " dos pedidos" }, { rotulo: "Vão para revisão", valor: num(L.length - r.so), nota: pct(1 - r.so / L.length, 0) + " dos pedidos" }, { rotulo: "Erros que passariam", valor: num(r.erros), nota: "pedidos no tipo errado" }, { rotulo: "Acerto do que segue sozinho", valor: pct(BI.div(r.so - r.erros, r.so)), nota: "sem corte seria " + pct(L.filter((l) => l.certo).length / L.length) }]);
+    const s = [{ nome: "Certos", cor: "--s1" }, { nome: "Errados", cor: "--s2" }], it = TIPOS.map((t) => { const l = L.filter((x) => x.previsto === t && x.confianca >= c / 100), k = l.filter((x) => x.certo).length; return { nome: t, v: [k, l.length - k] }; });
+    BI.cartao("c2", { titulo: "O que segue sozinho, por tipo", nota: `Tipo dado pelo classificador, com confiança de ${c}% ou mais.`, legenda: BI.legenda(s), tabela: { colunas: [{ t: "Tipo" }, { t: "Certos", n: 1 }, { t: "Errados", n: 1 }], linhas: it.map((i) => [i.nome, ...i.v]) }, desenhar: BI.barras(it, s, { f: num, empilhar: true, passo: 42, e: 100 }) }); }
+  const x = cortes.map((c) => c + "%"), se = [{ nome: "Seguem sozinhos", v: cortes.map((c) => em(c).so), cor: "--s1" }, { nome: "Erros que passariam", v: cortes.map((c) => em(c).erros), cor: "--s2" }];
+  BI.cartao("c1", { titulo: "Mais automação traz mais erro", nota: "Pedidos, por confiança mínima exigida.", legenda: BI.legenda(se), tabela: BI.tabelaSerie(x, se, num, "Confiança mínima"), desenhar: BI.linhas(x, se, { f: num, zero: true }) });
+  el("corte").oninput = medir; medir();
+});
+</script>
+</body>
+</html>

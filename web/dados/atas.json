@@ -1,0 +1,194 @@
+{
+ "reunioes": [
+  {
+   "id": "R1",
+   "titulo": "Lançamento do painel de vendas",
+   "data": "2026-11-16",
+   "participantes": [
+    "Marina",
+    "Caio",
+    "Renata",
+    "Otávio"
+   ],
+   "falas": [
+    [
+     "Marina",
+     "Bom dia, pessoal. O objetivo hoje é fechar o que falta para o painel de vendas entrar no ar."
+    ],
+    [
+     "Caio",
+     "O modelo de dados está pronto. Eu publico a versão de homologação até 18/11."
+    ],
+    [
+     "Renata",
+     "Consigo validar os números das lojas físicas até 20/11."
+    ],
+    [
+     "Marina",
+     "E o e-commerce, quem valida?"
+    ],
+    [
+     "Otávio",
+     "Alguém do e-commerce precisa validar, mas a Bia está de férias. Ainda não sei quem fica no lugar."
+    ],
+    [
+     "Caio",
+     "Tem um ponto: a base do marketplace chega com dois dias de atraso. Se continuar assim, o painel abre com número velho."
+    ],
+    [
+     "Marina",
+     "Então fica decidido: a primeira versão sai sem o marketplace, com um aviso na tela."
+    ],
+    [
+     "Renata",
+     "Concordo. Melhor sem do que errado."
+    ],
+    [
+     "Otávio",
+     "Vou abrir um chamado com o marketplace para reduzir esse atraso ainda hoje."
+    ],
+    [
+     "Marina",
+     "Eu aviso a diretoria sobre a mudança de escopo até 17/11."
+    ],
+    [
+     "Caio",
+     "Seria bom pensar em uma versão para celular um dia."
+    ],
+    [
+     "Marina",
+     "Boa ideia, mas não é para agora. Obrigada, gente."
+    ]
+   ],
+   "gabarito": {
+    "acoes": [
+     {
+      "fala": 1,
+      "dono": "Caio",
+      "prazo": "2026-11-18"
+     },
+     {
+      "fala": 2,
+      "dono": "Renata",
+      "prazo": "2026-11-20"
+     },
+     {
+      "fala": 4,
+      "dono": null,
+      "prazo": null
+     },
+     {
+      "fala": 8,
+      "dono": "Otávio",
+      "prazo": "2026-11-16"
+     },
+     {
+      "fala": 9,
+      "dono": "Marina",
+      "prazo": "2026-11-17"
+     }
+    ],
+    "decisoes": [
+     6
+    ],
+    "riscos": [
+     5
+    ]
+   }
+  },
+  {
+   "id": "R2",
+   "titulo": "Integração do estoque com o site",
+   "data": "2026-11-23",
+   "participantes": [
+    "Helena",
+    "Igor",
+    "Paula"
+   ],
+   "falas": [
+    [
+     "Helena",
+     "Vamos ver a integração de estoque. A virada continua marcada para 05/12?"
+    ],
+    [
+     "Igor",
+     "Continua. Eu termino os testes de carga até 27/11."
+    ],
+    [
+     "Paula",
+     "O time do depósito está sem treinamento. Se virar assim, eles vão continuar lançando na planilha."
+    ],
+    [
+     "Helena",
+     "Paula, você consegue montar o treinamento?"
+    ],
+    [
+     "Paula",
+     "Consigo. Deixo o material pronto até 30/11 e treino os dois turnos em 02/12."
+    ],
+    [
+     "Igor",
+     "Outra coisa: não temos plano de volta se a integração falhar no sábado."
+    ],
+    [
+     "Helena",
+     "Isso é sério. Igor, escreve o plano de volta e me manda até 28/11, por favor."
+    ],
+    [
+     "Igor",
+     "Pode deixar."
+    ],
+    [
+     "Helena",
+     "Decisão: se os testes de carga não passarem até 27/11, adiamos a virada para janeiro."
+    ],
+    [
+     "Paula",
+     "De acordo. E a comunicação com as lojas?"
+    ],
+    [
+     "Helena",
+     "Precisa acontecer, mas vou confirmar com o marketing quem assume."
+    ]
+   ],
+   "gabarito": {
+    "acoes": [
+     {
+      "fala": 1,
+      "dono": "Igor",
+      "prazo": "2026-11-27"
+     },
+     {
+      "fala": 4,
+      "dono": "Paula",
+      "prazo": "2026-11-30"
+     },
+     {
+      "fala": 6,
+      "dono": "Igor",
+      "prazo": "2026-11-28"
+     },
+     {
+      "fala": 10,
+      "dono": null,
+      "prazo": null
+     }
+    ],
+    "decisoes": [
+     8
+    ],
+    "riscos": [
+     2,
+     5
+    ]
+   }
+  }
+ ],
+ "regras": {
+  "esperados": 14,
+  "achados": 12,
+  "certos": 11,
+  "acoes": 9,
+  "acoes_completas": 5
+ }
+}
