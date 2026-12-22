@@ -45,7 +45,7 @@ ${f ? `<p><b>${f.texto}</b></p><div class="botoes"><button type="button" data-a=
   }
   el("pedidos").onclick = (e) => { const b = e.target.closest("button"); if (b) { atual = +b.dataset.i; mostrar(); el("pedidos").children[atual].focus(); } };
   el("ficha").onclick = (e) => { const a = e.target.dataset.a; if (!a) return; const d = demo.triagem[atual], t = el("tipo").value;
-    if (a === "desfazer") delete feito[atual]; else feito[atual] = { tipo: t, texto: a === "aprovar" ? (t === d.tipo ? "Registrado como a IA sugeriu." : `Registrado como ${t}. A correção fica guardada para medir a IA.`) : "Devolvido com as perguntas acima." };
+    if (a === "desfazer") delete feito[atual]; else feito[atual] = { tipo: t, texto: a === "aprovar" ? (t === d.tipo ? "Registrado como a IA sugeriu." : `Registrado como ${t}. No uso real, a correção seria guardada para medir a IA.`) : "Devolvido com as perguntas acima." };
     mostrar(); el("ficha").querySelector("[data-a]").focus(); };
   mostrar();
   const L = base.linhas.map((l) => ({ ...l, certo: l.tipo === l.previsto })), cortes = Array.from({ length: 13 }, (_, i) => 30 + i * 5);
